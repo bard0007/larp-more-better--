@@ -12,15 +12,11 @@
 ------------------
 - 安装脚本只会替换安装目录中的 larp-launcher.exe。
 - 首次安装前会把官方原版启动器备份为 larp-launcher.exe.original.bak（同目录），并生成 larp-launcher.exe.original.sha256.txt。
-- 不会修改 lmb.toml、bin\、mods\、logs\、data\、settings-backup\、存档或游戏目录（例如 D:\12311\GAME\Grand Theft Auto VI）。
-- 不会修改注册表、Steam 或 NVIDIA 设置。
+- 不会修改 lmb.toml、bin\、mods\、logs\、data\、settings-backup\、存档或游戏目录。
 
 三、安装步骤
 ------------
 1. 保持本补丁包为独立文件夹，不要把它解压/覆盖到原安装目录里。
-   推荐目录结构（本机已按此放置）：
-     ...\LarpMoreBetter-0.8.1\LarpMoreBetter-0.8.1\              <- 原安装目录（含 lmb.toml）
-     ...\LarpMoreBetter-0.8.1\LarpMoreBetter-0.8.1-中文补丁包\  <- 本补丁包
 2. 先退出正在运行的 LarpMoreBetter 启动器。
 3. 双击本文件夹中的“安装中文补丁.bat”。
    - 脚本会自动寻找同级的 LarpMoreBetter-0.8.1 安装目录。
