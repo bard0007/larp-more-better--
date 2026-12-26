@@ -1,0 +1,1524 @@
+# Simplified Chinese translation table for the LMB Launcher.
+# Format: English source text <TAB> Simplified Chinese translation
+# Lines beginning with # and empty lines are ignored.
+# English text must match the string passed to the launcher's Painter at runtime.
+#
+# ---- Tabs, pages, navigation ----
+Home	主页
+Graphics	画面
+Display & HDR	显示与 HDR
+Controls	操作
+Overlay & HUD	叠加层与 HUD
+Experimental	实验性
+Pre-Launch	启动前
+Mods	模组
+Tools	工具
+Library	库
+Back	返回
+‹ Back	‹ 返回
+‹ Back to Home	‹ 返回主页
+NEXT	下一步
+Play	开始游戏
+PLAY	开始游戏
+Quit	退出
+Toggle	切换
+Why?	为什么？
+Fix	修复
+Open folder	打开文件夹
+OPEN FOLDER	打开文件夹
+Open logs	打开日志
+Open logs folder	打开日志文件夹
+Show file	显示文件
+Reveal	定位
+Del	删除
+All	全部
+Scripts	脚本
+Plugins	插件
+Stream	流文件
+Visuals	视觉
+DLLs	DLL
+Presets	预设
+PRESET	预设
+SELECTED	已选择
+RECOMMENDED	推荐
+Custom	自定义
+Search settings… (/)	搜索设置… (/)
+# ---- Brand / headings ----
+LAUNCHER	启动器
+Launcher	启动器
+Larp More Better	Larp More Better
+LARP MORE BETTER · SETUP	LARP MORE BETTER · 初始设置
+GRAPHICS	画面
+LMB	LMB
+# ---- Presets and home ----
+Low-End PC	低端 PC
+Low-Spec 8GB	低配 8GB
+High-End PC	高端 PC
+Cinematic	电影级
+PS5 Pro	PS5 Pro
+Series S	Series S
+Series X	Series X
+Series S (XSS)	Series S (XSS)
+Series X (XSX)	Series X (XSX)
+Recommended	推荐
+1080p · 30+ fps	1080p · 30+ 帧
+1440p · 30 fps	1440p · 30 帧
+4K · 30 fps	4K · 30 帧
+4K · 60 fps	4K · 60 帧
+4K · RT max	4K · 光追最高
+DLSS K · Quality	DLSS K · 质量
+Skodar FG 2×	Skodar 帧生成 2×
+Beer RR · 2× FG	Beer RR · 2× 帧生成
+Quality · 2× FG	质量 · 2× 帧生成
+Balanced · 2× FG	均衡 · 2× 帧生成
+8 GB VRAM · 2× FG	8 GB 显存 · 2× 帧生成
+Balanced RR · 2× FG	均衡 RR · 2× 帧生成
+Tuned for your display and preset.	针对你的显示器和预设进行了调校。
+PM	下午
+Performance	性能
+Balanced	均衡
+Quality	质量
+HIGH	高
+High	高
+Medium	中
+Low	低
+Ultra	极高
+Ultra+	极高+
+# ---- Setup ----
+Choose your game	选择游戏
+No game found automatically. Browse to the folder that holds the game.	未自动找到游戏。请选择游戏所在的文件夹。
+Browse folder…	浏览文件夹…
+Pick a quality preset	选择画质预设
+You can change this any time on Home.	之后可随时在主页更改。
+VIDEO MEMORY	显存
+DISPLAY	显示器
+# ---- Home ----
+System health	系统健康状况
+Health checks run when the launcher opens	启动器打开时会运行健康检查
+Quality preset	画质预设
+Beer RR (Crisp Reflections)	Beer RR（清晰反射）
+Beer RR (Raw Reflections)	Beer RR（原始反射）
+Change game	更换游戏
+Add to Steam	添加到 Steam
+Close Steam for me	帮我关闭 Steam
+Customize Settings	自定义设置
+Ready to play	准备就绪
+Trophies: 0 / 54	奖杯：0 / 54
+In Steam · Add again	已在 Steam 中 · 再次添加
+Already in Steam · Add again	已在 Steam 中 · 再次添加
+Added to Steam · Start Steam again	已添加到 Steam · 请重新启动 Steam
+# ---- Setting labels: graphics ----
+Graphics preset	画质预设
+Upscaler	超分辨率
+Upscaling quality	超分质量
+DLSS model preset	DLSS 模型预设
+Ray Reconstruction	光线重建
+Ray Reconstruction quality	光线重建质量
+FG camera mode	帧生成相机模式
+Frame generation backend	帧生成后端
+Frame generation multiplier	帧生成倍率
+Frame generation	帧生成
+Ray Tracing	光线追踪
+Ray Tracing Quality	光线追踪质量
+Latency mode	延迟模式
+Sharpening	锐化
+Sharpening mode	锐化模式
+Texture detail	纹理细节
+Texture LOD bias	纹理 LOD 偏移
+Ray tracing quality	光线追踪质量
+Motion blur	动态模糊
+Sunset grade	日落色调
+Depth of field	景深
+Screen vignette	屏幕暗角
+Aim vignette	瞄准暗角
+Heatwave	热浪效果
+View distance	视野距离
+Soft shadows	柔和阴影
+Object detail distance	物体细节距离
+16x anisotropic filtering	16x 各向异性过滤
+Hair tile shadows	头发分块阴影
+Tree tessellation	树木曲面细分
+RR ray tracing blend	RR 光追混合
+Sun shadow quality	太阳阴影质量
+Local shadow quality	局部阴影质量
+Volumetrics quality	体积效果质量
+Reflection quality	反射质量
+Water quality	水体质量
+Video memory budget	显存预算
+Title render scale	游戏渲染比例
+Temporal anti-aliasing	时间抗锯齿
+Gamma	伽马
+Texture streaming budget	纹理流送预算
+Motion blur strength	动态模糊强度
+Motion blur limit	动态模糊上限
+Ray-traced reflections	光线追踪反射
+# ---- Setting labels: display ----
+Resolution	分辨率
+Window mode	窗口模式
+Frame pacing	帧率节奏
+Frame rate cap	帧率上限
+VSync	垂直同步
+Disable tearing	禁用画面撕裂
+Sync interval	同步间隔
+Background FPS	后台帧率
+HDR output	HDR 输出
+Automatic HDR detection	自动检测 HDR
+HDR tone mapping	HDR 色调映射
+HDR peak brightness	HDR 峰值亮度
+HDR paper white	HDR 纸张白
+HDR brightness	HDR 亮度
+HDR Brightness	HDR 亮度
+# ---- Setting labels: controls ----
+Keyboard and mouse	键盘和鼠标
+Keyboard driving	键盘驾驶
+Mixed input	混合输入
+Button prompts	按键提示
+Keyboard and mouse preset	键鼠预设
+First person	第一人称
+First-person shortcut	第一人称快捷键
+DualSense haptics	DualSense 触觉反馈
+DualSense PS5 feel	DualSense PS5 手感
+DualSense haptics gain	DualSense 触觉强度
+DualSense adaptive triggers	DualSense 自适应扳机
+DualSense trigger strength	DualSense 扳机力度
+DualSense trigger rumble	DualSense 扳机震动
+DualSense speaker	DualSense 扬声器
+DualSense speaker gain	DualSense 扬声器音量
+DualSense police radio	DualSense 警用电台
+DualSense lightbar	DualSense 灯条
+DualSense touchpad map	DualSense 触摸板映射
+# ---- Setting labels: overlay ----
+Performance HUD	性能 HUD
+FPS monitor style	帧率监控样式
+HUD corner	HUD 位置
+HUD hardware specs	HUD 硬件信息
+Shader notification	着色器通知
+Reduce motion	减少动态效果
+Startup shortcut hint	启动快捷键提示
+Controller overlay shortcut	手柄叠加层快捷键
+Achievements	成就
+# ---- Setting labels: experimental ----
+DLSS 5 Neural Rendering	DLSS 5 神经渲染
+DLSS 5 NR intensity	DLSS 5 NR 强度
+DLSS 5 NR structure	DLSS 5 NR 结构
+DLSS 5 NR tone	DLSS 5 NR 色调
+DLSS 5 NR skin	DLSS 5 NR 皮肤
+DLSS 5 model build	DLSS 5 模型版本
+Ultra ray-traced GI	超高质量光追全局光照
+Allow Frame Warp with frame generation	允许帧生成时使用 Frame Warp
+MFG Unlocker	MFG 解锁器
+First-person FOV (Experimental)	第一人称视野（实验性）
+Weather fix	天气修复
+Rain fix	雨水修复
+Water disturber order	水体扰动顺序
+# ---- Setting labels: pre-launch ----
+Console base profile	主机基础配置
+Monitor	显示器
+Startup movies	启动动画
+Ultimate Edition	终极版
+Vice City Pack	罪恶都市包
+Other add-on IDs	其他附加内容 ID
+Memory mode	内存模式
+Shader prewarm	着色器预热
+VRAM cap	显存上限
+Shader replacements	着色器替换
+HUD and UI resolution	HUD 与 UI 分辨率
+Check for updates	检查更新
+Update channel	更新通道
+# ---- Setting labels: raw engine tweaks ----
+Raw Engine Tweaks	引擎原始调整项
+Ambient lighting quality	环境光照质量
+Desired frame rate	目标帧率
+Global illumination quality	全局光照质量
+Graphics quality preset	画质预设
+Lighting quality	光照质量
+Mirror quality	镜面质量
+Particle quality	粒子质量
+Subsurface scattering	次表面散射
+Tessellation	曲面细分
+Texture quality	纹理质量
+Asynchronous compute	异步计算
+Light through thin surfaces	薄面透光
+Ray-tracing structure quality	光追结构质量
+Damage models	损伤模型
+Decal quality	贴花质量
+Decoration texture shift	装饰纹理偏移
+Deep surface quality	深层表面质量
+Sun screen-space shadows	太阳屏幕空间阴影
+Fur display quality	毛发显示质量
+Grass detail distance	草地细节距离
+Hair memory budget	头发显存预算
+Hair simulation quality	头发模拟质量
+Texture distance, all	纹理距离（全部）
+Texture distance, high mat.	纹理距离（高级材质）
+Texture distance, medium mat.	纹理距离（中级材质）
+Texture distance, low mat.	纹理距离（低级材质）
+Texture distance, buildings	纹理距离（建筑）
+Texture distance, objects	纹理距离（物体）
+Texture distance, HD models	纹理距离（高清模型）
+Texture distance, lone HD	纹理距离（独立高清模型）
+Texture distance, distant	纹理距离（远景）
+Texture distance, far 1	纹理距离（远 1）
+Texture distance, far 2	纹理距离（远 2）
+Texture distance, far 3	纹理距离（远 3）
+Texture distance, far 4	纹理距离（远 4）
+Small object cull size	小物体剔除尺寸
+Texture upgrades a frame	每帧纹理升级数
+Texture streaming quality	纹理流送质量
+Lens flare resolution shift	镜头光晕分辨率偏移
+Particle lighting quality	粒子光照质量
+People texture limit	人物纹理上限
+People props texture limit	人物道具纹理上限
+Parallax occlusion quality	视差遮蔽质量
+Ray-traced sun shadows	光追太阳阴影
+Ray-traced local shadows	光追局部阴影
+Ray-traced distant lights	光追远处灯光
+Ray-traced moving shadows	光追动态阴影
+See-through shadow quality	半透明阴影质量
+Tinted see-through shadows	半透明阴影着色
+Grass shadows	草地阴影
+Long shadows	长阴影
+Particle shadows	粒子阴影
+Sharpening strength (adv.)	锐化强度（高级）
+Screen-space samples	屏幕空间采样数
+Transfer queues	传输队列
+Tree quality	树木质量
+Imposter quality	远景替身质量
+Vehicle detail bias	车辆细节偏移
+Vehicle texture limit	车辆纹理上限
+High-detail vehicles	高细节车辆数
+Volumetric lighting quality	体积光照质量
+Volumetric ray-march quality	体积光线步进质量
+Volumetric full resolution	体积效果全分辨率
+Water lighting quality	水体光照质量
+Water reflection width	水面反射宽度
+Water reflection height	水面反射高度
+Water screen-space reflection	水面屏幕空间反射
+Water simulation quality	水体模拟质量
+Water wave simulation	水波模拟
+Water tessellation	水体曲面细分
+Weapon texture limit	武器纹理上限
+Height-map shadow quality	高度图阴影质量
+Map multisampling	地图多重采样
+Variable-rate shading	可变速率着色
+Time-of-day quality	昼夜时间质量
+Texture level bias	纹理级别偏移
+# ---- Option labels ----
+Auto	自动
+Off	关闭
+On	开启
+Default	默认
+Uncapped	无上限
+Auto (EDID)	自动（EDID）
+Auto VRR	自动 VRR
+Match monitor	匹配显示器
+Vanilla (Game)	原版（游戏）
+Projection (Default)	投影（默认）
+Synced (GPU)	同步（GPU）
+Real (CPU)	真实（CPU）
+Frame Warp (Exp.)	Frame Warp（实验性）
+Frame Warp	Frame Warp
+Streamline (Skodar)	Streamline（Skodar）
+DLSS NGX	DLSS NGX
+DLSS	DLSS
+FSR	FSR
+XeSS	XeSS
+DittoSR	DittoSR
+RenoDRT	RenoDRT
+RenoDX	RenoDX
+PsychoV	PsychoV
+NIS	NIS
+CAS	CAS
+1 level down	降低 1 级
+2 levels down	降低 2 级
+Aces	ACES
+Dice	DICE
+Reinhard	Reinhard
+Crisp	锐利
+Fast	快速
+Full	完整
+Essential	精简
+Intro	开场
+Classic	经典
+Modern	现代
+Mini	迷你
+Manual	手动
+Native	原生
+Raw	原始
+Perf	性能
+Reflex	Reflex
+Reflex Boost	Reflex 加速
+Max	最高
+Borderless	无边框
+Fullscreen	全屏
+Windowed	窗口化
+Top Left	左上
+Top Center	顶部居中
+Top Right	右上
+Bottom Left	左下
+Bottom Center	底部居中
+Bottom Right	右下
+Stable	稳定
+Ultra Quality	超高质量
+Ultra Perf	超高速度
+Vodka	Vodka
+Playstation	PlayStation
+Xbox	Xbox
+Steam	Steam
+Keys	键盘
+Square Dpad Down	方块 / 十字键下
+Stick Clicks	按下摇杆
+Steam Grip	Steam 握持
+Mvfg	MVFG
+Dlss Ngx	DLSS NGX
+Dlss Streamline	Streamline
+Rr	RR
+FP8	FP8
+FP16	FP16
+# ---- Setting help and about ----
+Can be changed in F10 during play.	可在游戏中按 F10 修改。
+Takes effect when the game resets the renderer.	游戏重置渲染器后生效。
+Takes effect on game restart.	重启游戏后生效。
+Auto picks for you: Streamline (Skodar) on RTX 40/50 with DLSS (RTX 20/30 too once the MFG Unlocker is installed), XeSS when XeSS is the upscaler, and FSR on AMD, Intel and everything else. Streamline (Skodar) is NVIDIA DLSS frame generation with multi-frame. DLSS NGX is the older NVIDIA path, 2x only. MVFG is the engine's own generator, 2x to 6x on any GPU. FSR runs on any GPU at 2x. XeSS reaches 4x on Intel Arc.	自动选择：RTX 40/50 搭配 DLSS 时使用 Streamline（Skodar）（RTX 20/30 安装 MFG 解锁器后同样可用）；超分器为 XeSS 时使用 XeSS；AMD、Intel 及其他显卡使用 FSR。Streamline（Skodar）是 NVIDIA DLSS 的多帧生成。DLSS NGX 是较旧的 NVIDIA 路径，仅支持 2×。MVFG 是引擎自带的帧生成器，任何 GPU 均可支持 2× 至 6×。FSR 在任何 GPU 上均以 2× 运行。XeSS 在 Intel Arc 上最高支持 4×。
+How many frames are shown for each rendered frame. 2x works on every backend. 3x and up need Streamline (Skodar) on RTX 50 (or the MFG Unlocker on RTX 40), MVFG, or XeSS on Intel Arc. On RTX 20/30, Streamline (Skodar) needs the MFG Unlocker in bin/mfg even at 2x; without it Auto uses FSR.	每渲染一帧所显示的帧数。2× 适用于所有后端。3× 及以上需要 RTX 50 上的 Streamline（Skodar）（或 RTX 40 上的 MFG 解锁器）、MVFG，或 Intel Arc 上的 XeSS。在 RTX 20/30 上，即使 2× 也需要 bin/mfg 中的 MFG 解锁器才能使用 Streamline（Skodar）；若没有，自动模式会使用 FSR。
+DLSS Ray Reconstruction cleans up ray-traced lighting and reflections with NVIDIA's AI denoiser. Needs an RTX GPU and DLSS as the upscaler.	DLSS 光线重建使用 NVIDIA 的 AI 降噪器清理光线追踪光照和反射。需要 RTX GPU，并将 DLSS 用作超分器。
+Sharper, cleaner ray-traced reflections: raw reflection rays go straight to DLSS Ray Reconstruction. Needs an NVIDIA RTX GPU; on AMD, Intel and GTX cards it stays inactive, also inside the PS5 Pro and High-End PC presets that ship with it. One click wires the whole combo: DLSS + Ray Reconstruction + RT Quality (Crisp) + Raw Reflections, with the legacy RR blend switched off. Turning it off leaves the rest alone.	更锐利、更干净的光线追踪反射：原始反射光线直接交由 DLSS 光线重建处理。需要 NVIDIA RTX GPU；在 AMD、Intel 和 GTX 显卡上不会生效，包括自带该选项的 PS5 Pro 和高端 PC 预设中也是如此。一键即可完成整套组合：DLSS + 光线重建 + 光追质量（锐利）+ 原始反射，并关闭旧版 RR 混合。关闭本项不会改动其他设置。
+Camera data sent to DLSS Frame Generation. Projection avoids pan ghosting; Synced (GPU) uses render-frame matrices to reduce character warble; Real uses legacy CPU camera.	发送给 DLSS 帧生成的相机数据。投影可避免平移拖影；同步（GPU）使用渲染帧矩阵以减少角色抖动；真实（CPU）使用旧版 CPU 相机。
+Uses PS5 engine and shake tuning on PlayStation DualSense controllers only. Auto leaves Xbox controllers on stock Xbox rumble.	仅在 PlayStation DualSense 手柄上使用 PS5 引擎与震动调校。自动模式下，Xbox 手柄保持原厂 Xbox 震动。
+Higher-quality ray-traced indirect light, the bounce lighting in shade and interiors. Costs GPU time and video memory, so it suits high-end cards.	更高质量的光线追踪间接光，即阴影和室内环境中的反弹光。会额外占用 GPU 时间和显存，适合高端显卡。
+# ---- Setting side panel / row UI ----
+Locate DLL / ZIP...	定位 DLL / ZIP...
+Download MFG-Unlocker 1.7.3	下载 MFG-Unlocker 1.7.3
+Optional CPU boost	可选 CPU 加速
+Optional CPU boost (~1–2% FPS, steadier 0.1% lows) from 2 MB memory pages. Windows 11 strips 'Lock pages in memory' from admin accounts unless the app runs as Administrator: grant once (one UAC prompt), reboot, then launch as Administrator — or use a standard user account.	可选 CPU 加速（帧率提升约 1–2%，0.1% 低帧更稳定）：让游戏将内存保留在 2 MB 页面而非 4 KB 页面。Windows 11 会从管理员账户移除“锁定内存页”权限，除非应用以管理员身份运行：授权一次（一次 UAC 提示），重启后以管理员身份启动 — 或使用标准用户账户。
+Grant 2 MB Large Pages (Admin)	授予 2 MB 大页权限（管理员）
+2 MB Large Pages · Filtered Admin	2 MB 大页 · 已筛选管理员
+Fix pagefile (Admin)	修复页面文件（管理员）
+# ---- Mods page ----
+VISE Mod Loader & Trainer	VISE 模组加载器与修改器
+Not Installed	未安装
+Installed scripts or plugins need VISE — click Install VISE below.	已安装的脚本或插件需要 VISE — 请点击下方“安装 VISE”。
+Install VISE	安装 VISE
+Open Mods Folder	打开模组文件夹
+Drop ZIP, scripts, plugins, or DLLs anywhere	可将 ZIP、脚本、插件或 DLL 拖放到任意位置
+Luau Script	Luau 脚本
+Stream Asset	流资源
+MOD SAFETY	模组安全
+Clean Session (No Mods)	纯净会话（无模组）
+Turn on to launch completely clean for troubleshooting.	开启后以完全纯净模式启动，便于排查问题。
+Installed mods require VISE	已安装的模组需要 VISE
+Install VISE from the top card to activate your .luau scripts, .asi plugins, and stream overrides.	请从顶部卡片安装 VISE，以启用 .luau 脚本、.asi 插件和流覆盖。
+VISE Luau	VISE Luau
+VISE Luau script	VISE Luau 脚本
+VISE Luau script (hot-reloads from bin\scripts\)	VISE Luau 脚本（从 bin\scripts\ 热重载）
+Mod Inspector	模组检查器
++ Add Mod…	+ 添加模组…
+Clean Session OFF · Mods enabled	纯净会话关闭 · 模组已启用
+Clean Session ON · Mods bypassed	纯净会话开启 · 模组已绕过
+Drag & drop .zip, .luau, .asi, .dll, .addon64, or stream files anywhere	可将 .zip、.luau、.asi、.dll、.addon64 或流文件拖放到任意位置
+No mods installed yet. Click + Add Mod… or drop files anywhere on this window.	尚未安装模组。点击“+ 添加模组…”或将文件拖放到窗口任意位置。
+No mods match this filter.	没有符合此筛选条件的模组。
+Select a mod to inspect its folder, size, loader, and tips. Drop any ZIP, script, plugin, or DLL to install automatically.	选择一个模组以查看其文件夹、大小、加载器和提示。拖入任意 ZIP、脚本、插件或 DLL 即可自动安装。
+Foreign Proxy	外部代理文件
+Mod no longer present	模组已不存在
+Importing mods	正在导入模组
+# ---- Tools page ----
+Check for Updates	检查更新
+Shader cache	着色器缓存
+Save manager	存档管理
+Import, back up and restore saves	导入、备份和恢复存档
+Snapshots	快照
+Restore earlier settings	恢复之前的设置
+Performance overlay and HUD settings	性能叠加层与 HUD 设置
+Shortcut with artwork	带艺术图的快捷方式
+Desktop shortcut	桌面快捷方式
+Start the game from your desktop	从桌面启动游戏
+NVIDIA shader heap	NVIDIA 着色器堆
+NVIDIA driver profile unavailable for this build	此版本无法使用 NVIDIA 驱动配置文件
+Bug report	问题报告
+Zip of logs for a bug report	用于问题报告的日志压缩包
+Launcher and game logs	启动器和游戏日志
+Open lmb.toml	打开 lmb.toml
+All launcher settings in one file	所有启动器设置都在此文件中
+Developer overrides	开发者覆盖项
+Include latest save	包含最新存档
+Attach your newest save to bug reports	将最新存档附加到问题报告
+Allow custom larp.exe	允许自定义 larp.exe
+Custom folder	自定义文件夹
+Default folder	默认文件夹
+# ---- Achievements page ----
+All (55)	全部 (55)
+Unlocked (2)	已解锁 (2)
+Locked (53)	未解锁 (53)
+Unlocked	已解锁
+Locked	未解锁
+Hidden until unlocked.	解锁前隐藏。
+Secret Achievement	隐藏成就
+TOAST ENGINE STATUS	提示引擎状态
+No external achievement DLL active · LMB ready.	未检测到外部成就 DLL · LMB 已就绪。
+ACHIEVEMENT SETTINGS	成就设置
+Enabled	已启用
+Toasts	弹出提示
+Sound	音效
+Volume	音量
+Position	位置
+Hide Secrets	隐藏隐藏成就
+Progress Toasts	进度提示
+PROGRESS DATA	进度数据
+Scans LarpCity, ViceTrack, SumoNoir & Enhanced.	扫描 LarpCity、ViceTrack、SumoNoir 和 Enhanced。
+Import Progress	导入进度
+Reset Progress (with Backup)	重置进度（含备份）
+Offline progress stored in data\<title_id>\achievements.json · settings saved to lmb.toml	离线进度保存在 data\<title_id>\achievements.json · 设置保存在 lmb.toml
+Confirm Reset? (Backup Saved)	确认重置？（已备份）
+Achievement sound muted	成就音效已静音
+Achievement sound on	成就音效已开启
+Achievements enabled	成就已启用
+Achievements disabled	成就已禁用
+Progress toasts on	进度提示已开启
+Progress toasts off	进度提示已关闭
+Secret achievements hidden	隐藏成就已隐藏
+Secret achievements revealed	隐藏成就已显示
+Achievement progress cleared	成就进度已清除
+Imported	已导入
+No achievements in catalog.	目录中没有成就。
+No achievements unlocked yet. Play offline or click Import Progress on the right.	尚未解锁任何成就。可离线游玩，或点击右侧“导入进度”。
+Every achievement is unlocked — King of Leonida!	已解锁全部成就 — 莱奥尼达之王！
+Built-in achievements are disabled in lmb.toml.	已在 lmb.toml 中禁用内置成就。
+Achievements · Custom Catalog	成就 · 自定义目录
+Importing achievements	正在导入成就
+Import finished	导入完成
+# ---- Crash page ----
+The game closed unexpectedly	游戏意外关闭
+GPU Device Removed / Hung (DXGI)	GPU 设备被移除 / 挂起（DXGI）
+The GPU driver reset or timed out. Check your NVIDIA shader heap (>= 2048 MiB) and GPU driver (>= 576.00), or clear the shader cache.	GPU 驱动重置或超时。请检查 NVIDIA 着色器堆（>= 2048 MiB）和 GPU 驱动（>= 576.00），或清除着色器缓存。
+Fix NVIDIA Shader Heap	修复 NVIDIA 着色器堆
+Switch to x86-64-v3	切换到 x86-64-v3
+Clear Shader Cache	清除着色器缓存
+Restore Last Working Settings	恢复上次可用的设置
+Create Bug Report Zip	创建问题报告压缩包
+Dismiss	忽略
+Skip Faulting Shader(s)	跳过错开着色器
+# ---- Common dialogs, buttons, status ----
+Settings saved	设置已保存
+Settings restored	设置已恢复
+Setup complete	初始设置完成
+Game folder saved	游戏文件夹已保存
+Settings unavailable	设置不可用
+Keep mine	保留我的设置
+Reloaded lmb.toml	已重新加载 lmb.toml
+Reloaded lmb.toml changes	已重新加载 lmb.toml 的更改
+Merged external lmb.toml changes	已合并外部 lmb.toml 更改
+Kept launcher settings	已保留启动器设置
+lmb.toml changed outside the launcher	lmb.toml 已在启动器外被修改
+Read only	只读
+Read only ·	只读 ·
+Checking…	正在检查…
+Checking your PC…	正在检查你的电脑…
+Checking for updates…	正在检查更新…
+Creating report	正在创建报告
+Importing saves	正在导入存档
+Backing up saves	正在备份存档
+Restoring saves	正在恢复存档
+Installing VISE	正在安装 VISE
+Starting the game	正在启动游戏
+Stopping the game…	正在停止游戏…
+Updating launcher	正在更新启动器
+Preparing update…	正在准备更新…
+Finishing operation…	正在完成操作…
+Cleaning old v0.5 shader cache	正在清理旧版 v0.5 着色器缓存
+Deleting old shader cache	正在删除旧着色器缓存
+Moving shader cache	正在移动着色器缓存
+Checking VISE release	正在检查 VISE 版本
+Rolling back VISE	正在回滚 VISE
+Updating NVIDIA profile	正在更新 NVIDIA 配置文件
+Enabling 2 MB Large Pages	正在启用 2 MB 大页
+Setting the Windows pagefile	正在设置 Windows 页面文件
+Adding Steam shortcut	正在添加 Steam 快捷方式
+Restart pending	等待重启
+Shaders in flight	着色器编译中
+Cache changed	缓存已更改
+Cache changed. Reopen the launcher.	缓存已更改，请重新打开启动器。
+Tool stopped	工具已停止
+Scan cancelled	扫描已取消
+Launch canceled	启动已取消
+Reset canceled	重置已取消
+Delete canceled	删除已取消
+Action unavailable	操作不可用
+Fix unavailable	修复不可用
+Setting unavailable	设置不可用
+Preset unavailable	预设不可用
+Cleanup unavailable	清理不可用
+Confirmation expired	确认已过期
+No backups yet	还没有备份
+Backup not found	未找到备份
+Snapshot not found	未找到快照
+Save folder not found	未找到存档文件夹
+No old cache found	未找到旧缓存
+Nothing to restore	没有可恢复的内容
+No update available	没有可用更新
+No update package	没有更新包
+No update to skip	没有可跳过的更新
+Update acknowledged	已确认更新
+Update check stopped	更新检查已停止
+Game not found	未找到游戏
+Game window open	游戏窗口已打开
+The game is already starting	游戏已在启动中
+game already running	游戏已在运行
+Close the game first	请先关闭游戏
+Choose your game folder first	请先选择游戏文件夹
+Ready · shaders warm	就绪 · 着色器已预热
+Stop	停止
+OK	确定
+Yes	是
+No	否
+Cancel	取消
+Confirm	确认
+Retry	重试
+Active	已启用
+Inactive	未启用
+Disabled	已禁用
+Import	导入
+Export	导出
+Restore	恢复
+Reset	重置
+Delete	删除
+Remove	移除
+Close	关闭
+Update	更新
+Install	安装
+Paused	已暂停
+Up to date	已是最新
+Skip this version	跳过此版本
+Update available	有可用更新
+Update & Restart	更新并重启
+Update / Check	更新 / 检查
+Roll back previous update	回滚到上一版本
+Release Notes	更新日志
+Launcher Updates	启动器更新
+Unsafe install directory	不安全的安装目录
+Cannot open lmb.toml	无法打开 lmb.toml
+Settings moved to lmb.toml	设置已迁移到 lmb.toml
+Created lmb.toml	已创建 lmb.toml
+Removed	已移除
+Click to configure	点击进行配置
+Click again	再次点击
+click again	再次点击
+Sure?	确认？
+Wait for the current operation	请等待当前操作完成
+Wait a moment, then click again to confirm	请稍候，然后再次点击确认
+Check stopped	检查已停止
+Health checks stopped	健康检查已停止
+No active display	没有活动显示器
+Primary display	主显示器
+System adapter	系统适配器
+GPU preference	GPU 偏好
+Portable folder	便携文件夹
+Portable folder (beside launcher)	便携文件夹（启动器旁）
+# ---- Notifications / toasts ----
+Undo	撤销
+Desktop shortcut created	桌面快捷方式已创建
+Desktop shortcut already exists	桌面快捷方式已存在
+Game closed · Settings reloaded	游戏已关闭 · 设置已重新加载
+Game is running — edit settings in F10 (changes reload automatically when you exit)	游戏正在运行 — 请按 F10 修改设置（退出后更改会自动重新加载）
+Trophies: 2 / 54	奖杯：2 / 54
+The launcher minimizes when the game window opens and comes back when you quit.	游戏窗口打开时启动器会最小化，退出游戏后会恢复。
+Tree tessellation is on	树木曲面细分已开启
+Tree tessellation off	树木曲面细分已关闭
+Next launch uses the x86-64-v3 build	下次启动将使用 x86-64-v3 版本
+Portable shader cache enabled	已启用便携着色器缓存
+Shader cache cleared	着色器缓存已清除
+Shader cache cleared ·	着色器缓存已清除 ·
+Shader cache reset to default	着色器缓存已重置为默认
+Shader cache version recorded	已记录着色器缓存版本
+Shader files restored	着色器文件已恢复
+Old shader cache deleted	旧着色器缓存已删除
+Old shader cache deleted ·	旧着色器缓存已删除 ·
+No old shader cache found	未找到旧着色器缓存
+Cap	上限
+# ---- Chinese-specific labels (launcher language) ----
+Language	语言
+简体中文	简体中文
+Bronze	铜杯
+Silver	银杯
+Gold	金杯
+Mythic	神话
+Mythic · 0G	神话 · 0G
+Keys Arrival	钥匙到来
+Complete the opening story sequence in Leonida.	完成列奥尼达的开场故事序列。
+Fresh Out of Parole	刚出假释
+Reunite and establish a foothold on the coast.	在海岸重聚并建立立足点。
+First Score	首战告捷
+Pull off your first major job together.	一起完成你们的第一个重大行动。
+Vice Lights	罪恶都市之光
+Reach the Vice City chapter of the story.	抵达故事的罪恶都市章节。
+Low Tide, High Stakes	潮落险高
+Finish the Grassrivers story arc.	完成草河故事线。
+Port Authority	港务局
+Complete the Port Gellhorn story chapter.	完成盖尔霍恩港故事章节。
+Into the Hills	深入群山
+Complete the Mount Kalaga story chapter.	完成卡拉加山故事章节。
+Neon Fallout	霓虹余波
+Survive the mid-story turning point.	在故事中段的转折点中存活下来。
+All Bets In	全押
+Complete the penultimate heist setup.	完成倒数第二个劫案的准备工作。
+Heat Wave	热浪
+Escape the state-wide crackdown.	逃离全州范围的严打行动。
+Point of No Return	不归点
+Lock in your plan for the final job.	敲定最终行动的計畫。
+Sunset Over Vice	罪恶都市日落
+Complete the main story finale.	完成主线故事终章。
+State Champion	州冠军
+Reach 100% total game completion across Leonida.	达到列奥尼达全境 100% 游戏完成度。
+Daredevil Circuit	特技巡回
+Complete all 250 stunt challenges across the state.	完成全州全部 250 个特技挑战。
+Jack of All Trades	多面手
+Try all 9 distinct recreation and side activity types.	尝试全部 9 种不同的娱乐和支线活动类型。
+Deadeye Discipline	神枪手训练
+Clear all 42 shooting range drills.	完成全部 42 个射击场训练项目。
+Airspace Ace	空域王牌
+Win all 14 drone race courses.	赢得全部 14 个无人机竞速赛道。
+Street Legend	街头传奇
+Finish first in 20 sanctioned street and off-road races.	在 20 场获准的街头和越野比赛中获得第一名。
+Clean Getaway	干净脱身
+Lose a maximum-level police pursuit.	甩掉最高通缉等级的警方追捕。
+Two-Lane Drift	双车道漂移
+Hold a clean continuous drift at high speed.	在高速下保持一次干净连续的漂移。
+Full Throttle	全速前进
+Reach top speed in a tuned performance car.	驾驶调校过的性能车达到极速。
+Coastal Flyer	海岸飞行员
+Pilot an aircraft cleanly under key bridges.	驾驶飞机干净地穿过关键桥梁下方。
+Deep Water	深水区
+Explore the reefs and wrecks off the Leonida Keys.	探索列奥尼达群岛附近的珊瑚礁和沉船。
+Local Legends	当地传奇
+Complete all 8 stranger storylines across Leonida.	完成列奥尼达全部 8 条陌生人故事线。
+Good Samaritan	好撒玛利亚人
+Step in to resolve a roadside world encounter.	介入并解决一次路边世界遭遇。
+Night Owl	夜猫子
+Visit a club and take in a full late-night set.	光顾一家俱乐部并完整欣赏一场深夜演出。
+Inner Calm	内心平静
+Discover and complete all 18 meditation spots.	发现并完成全部 18 个冥想点。
+Picture Perfect	完美画面
+Capture and save a scenic shot with Photo Studio.	使用摄影工作室拍摄并保存一张风景照片。
+Full Deck	全套卡牌
+Assemble all 3 collectible card sets.	集齐全部 3 套收藏卡。
+Checked In Everywhere	处处打卡
+Log in at all 100 social check-in landmarks.	在全部 100 个社交打卡地标登录。
+Challenge Accepted	接受挑战
+Complete 50 gameplay and mastery challenges.	完成 50 个游戏玩法和精通挑战。
+Custom Ride	定制座驾
+Fully upgrade a personal vehicle at a mod shop.	在改装店全面升级一辆个人载具。
+Fresh Fit	全新穿搭
+Assemble a custom outfit across every apparel slot.	为每个服装槽位搭配一套自定义服装。
+Motorhead	车迷
+Drive 100 unique vehicle models across Leonida.	在列奥尼达驾驶 100 种不同车型。
+Open Water	开阔水域
+Cross the channel on a personal watercraft.	驾驶私人水上摩托穿越海峡。
+Swamp Runner	沼泽飞驰
+Navigate the wetlands at speed in an airboat.	驾驶汽船高速穿越湿地。
+Backcountry Tracker	荒野追踪者
+Observe rare wildlife in the northern wilds.	在北部荒野观察稀有野生动物。
+Silent Approach	无声潜入
+Clear an enemy compound without tripping an alarm.	在不触发警报的情况下清理一处敌方据点。
+Vault Cracker	金库大盗
+Crack all 5 regional bank vaults.	撬开全部 5 个地区银行金库。
+High Roller	豪赌客
+Win a big payout at a local wagering venue.	在当地博彩场所赢得一笔巨额奖金。
+Cartographer	制图师
+Reveal all 52 map regions across Leonida.	揭开列奥尼达全部 52 个地图区域。
+Turf Cleared	地盘肃清
+Shut down all 9 rival gang operations.	端掉全部 9 个敌对帮派据点。
+Partner Sync	搭档同步
+Execute a seamless dual-character takedown.	执行一次无缝的双人制服动作。
+Bounty Hunter	赏金猎人
+Bring in a high-value bail target alive.	活捉一名高价值保释目标。
+Off the Grid	远离网络
+Evade search helicopters from the wilderness.	从荒野中甩掉搜索直升机。
+Urban Legend	都市传说
+Uncover a hidden Leonida urban myth encounter.	揭开一个隐藏的列奥尼达都市传说遭遇。
+Crossroads	十字路口
+Reach 500 cumulative world reputation choices.	累计达到 500 次世界声望选择。
+Air Support	空中支援
+Land a helicopter on a downtown skyscraper pad.	将直升机降落在市中心摩天大楼停机坪上。
+Precision Driver	精准车手
+Finish a timed point-to-point run with zero collisions.	在零碰撞的情况下完成一次计时点到点驾驶。
+Arsenal Ready	军火就绪
+Customize a full loadout with optics and grips.	为全套装备自定义瞄准镜和握把。
+Dirty Money	黑钱
+Collect 250,000 in marked bills.	收集 250,000 标记钞票。
+Big Spender	挥金如土
+Spend 100,000 across shops and services.	在商店和服务上消费 100,000。
+Real Estate Mogul	地产大亨
+Acquire all 8 purchasable garages.	购入全部 8 个可购买车库。
+Scooter Duo	踏板双人组
+Cruise 10 miles alongside your partner on scooters.	与搭档一起骑踏板车巡航 10 英里。
+King of Leonida	列奥尼达之王
+Unlock all 54 base achievements.	解锁全部 54 个基础成就。
+Unlocked · {}	已解锁 · {}
+Locked ({})	未解锁（{}）
+All ({})	全部（{}）
+Unlocked ({})	已解锁（{}）
+No external achievement sources found	未找到外部成就来源
+{}, +{} more	{}，另有 {} 个
+{} imported	已导入 {} 个
+{} upgraded	已升级 {} 个
+King of Leonida unlocked	已解锁“列奥尼达之王”
+Invalid title ID: {}	无效的标题 ID：{}
+Achievement #{}	成就 #{}
+Tracked offline progress.	离线追踪的进度。
+Sibling ({})	同级目录（{}）
+AppData ({})	AppData（{}）
+Local Achievements	本地成就
+AppData mods	AppData 模组
+{} / {} · {}%	{} / {} · {}%
+Trophies: {} / {}	奖杯：{} / {}
+{} / {} Unlocked · {} / {} G	{} / {} 已解锁 · {} / {} G
+Title {}	标题 {}
+{} · {}G	{} · {}G
+Mods: VISE + {} active · Clean Session OFF	模组：VISE + {} 个已启用 · 纯净会话关闭
+Mods: {} active · Clean Session OFF	模组：{} 个已启用 · 纯净会话关闭
+Mods · Open Mods tab	模组 · 打开模组页
+Choose game	选择游戏
+DLC: Ultimate ✓	DLC：终极版 ✓
+DLC: Ultimate	DLC：终极版
+DLC: Vice City ✓	DLC：罪恶都市 ✓
+DLC: Vice City	DLC：罪恶都市
+All good	一切正常
+{} issues	{} 个问题
+Open settings	打开设置
+Unknown	未知
+Selected · {}	已选择 · {}
+Recommended for your {} GPU: {}	为你的 {} 显卡推荐：{}
+No settings match "{}"	没有与“{}”匹配的设置
+Press Esc or click × to clear search.	按 Esc 或点击 × 清除搜索。
+None	无
+Delete old shader cache · {}	删除旧着色器缓存 · {}
+Pick a preset	选择预设
+Import preset	导入预设
+Export preset	导出预设
+2 MB Large Pages: Active	2 MB 大页：已启用
+2 MB Large Pages	2 MB 大页
+Enabled — sign out or reboot Windows once to activate.	已启用 — 请注销或重启 Windows 一次以生效。
+Granted — sign out or reboot once, then launch as Administrator (or use a standard Windows user account for automatic 2 MB pages without UAC).	已授予 — 请注销或重启一次，然后以管理员身份启动（或使用标准 Windows 用户账户，无需 UAC 即可自动启用 2 MB 大页）。
+Optional CPU boost (~1–2% FPS, steadier 0.1% lows): the game keeps its memory in 2 MB pages instead of 4 KB ones. One Windows admin prompt (UAC) grants 'Lock pages in memory'; sign out or reboot once to activate.	可选的 CPU 加速（约 1–2% FPS，0.1% 低帧更稳定）：让游戏以 2 MB 大页而非 4 KB 页面保存内存。只需一次 Windows 管理员授权（UAC）授予“锁定内存页”权限；注销或重启一次后生效。
+Enable 2 MB Large Pages (Admin)	启用 2 MB 大页（管理员）
+Canceled — no system changes made.	已取消 — 未对系统做任何更改。
+Raise to {} MB · {}	提升至 {} MB · {}
+now 512 MB (default)	当前 512 MB（默认）
+now {} MB	当前 {} MB
+OK · {} MB	正常 · {} MB
+Raise to {} MB	提升至 {} MB
+Failed · Click to retry ({} MB)	失败 · 点击重试（{} MB）
+{} · Retry	{} · 重试
+Installed {} · Channel: {}	已安装 {} · 通道：{}
+Roll back to {}	回滚到 {}
+Installed: {}	已安装：{}
+Empty	空
+Sign into Steam once first	请先登录一次 Steam
+Zip of logs · includes latest save	日志压缩包 · 包含最新存档
+{} active · edit [overrides] in lmb.toml	{} 个生效 · 在 lmb.toml 中编辑 [overrides]
+Import preset…	导入预设…
+Export preset…	导出预设…
+Custom larp.exe · BYPASS ON	自定义 larp.exe · 绕过已开启
+Achievements · {} / {} ({} G)	成就 · {} / {}（{} G）
+Steam account {} of {}	Steam 账户 {} / {}
+2 MB Large Pages · Reboot to activate	2 MB 大页 · 重启后生效
+2 MB Large Pages · Reboot & run as Admin	2 MB 大页 · 重启并以管理员身份运行
+Last report · {}	最近报告 · {}
+Empty (0 B)	空（0 B）
+Choose folder…	选择文件夹…
+Portable folder ✓	便携文件夹 ✓
+Use portable folder	使用便携文件夹
+Reset to default	恢复默认
+Clear cache	清除缓存
+Portable mode moves your shader cache beside the launcher (cache-v07) so your install stays self-contained. Clearing the cache makes the next launch compile shaders again.	便携模式会将着色器缓存移到启动器旁（cache-v07），让安装目录保持自包含。清除缓存后，下次启动会重新编译着色器。
+Found save folders	找到的存档文件夹
+No other saves found. Use Import from folder…	未找到其他存档。请使用“从文件夹导入…”。
+{} · {} saves · {}	{} · {} 个存档 · {}
+Back up now	立即备份
+Import from folder…	从文件夹导入…
+Backups	备份
+No saved settings yet	尚无已保存的设置
+Newer	较新
+Older	较旧
+Finishing	正在收尾
+Exit code {}	退出代码 {}
+  +{} more	  另有 {} 个
+Locate DLL / ZIP…	定位 DLL / ZIP…
+{} GB	{} GB
+{} MB	{} MB
+{} fps	{} 帧/秒
+{} dB	{} dB
+{} nits	{} nits
+{} refreshes	{} 次刷新
+{}  ·  {} Hz	{}  ·  {} Hz
+Active v{}	已启用 v{}
+Paused v{}	已暂停 v{}
+Loads .luau scripts, .asi plugins (ViceHook / SHVI), and VFS stream overrides.	加载 .luau 脚本、.asi 插件（ViceHook / SHVI）和 VFS 流覆盖。
+Update available: v{} · Press F4 or Insert in-game for trainer	有可用更新：v{} · 游戏内按 F4 或 Insert 打开修改器
+Loads bin\scripts, bin\plugins, and bin\mods\stream · F4 for trainer	加载 bin\scripts、bin\plugins 和 bin\mods\stream · 按 F4 打开修改器
+VISE paused (xinput1_4.dll.off) — scripts and plugins will not load.	VISE 已暂停（xinput1_4.dll.off）— 脚本和插件将不会加载。
+Another bin\xinput1_4.dll is present — Install VISE backs it up safely.	存在另一个 bin\xinput1_4.dll — 安装 VISE 时会安全备份它。
+Import ZIP…	导入 ZIP…
+Update v{}	更新 v{}
+Rollback v{}	回滚 v{}
+VISE Loader	VISE 加载器
+Trainer Menu (F4)	修改器菜单（F4）
+ · Dual Copy	 · 双重副本
+ · Shadowed	 · 已被遮蔽
+Bypassing VISE, mods\, and bin\ proxies on launch.	启动时绕过 VISE、mods\ 和 bin\ 代理。
+Active: {}   ·   Conflicts: {}	已启用：{}   ·   冲突：{}
+Folder: {}  ({})	文件夹：{}（{}）
+SHA-256: {}…	SHA-256：{}…
+A Toggle  ·  X Remove  ·  Y Add Mod  ·  LB/RB Tabs  ·  B Home	A 开关  ·  X 移除  ·  Y 添加模组  ·  LB/RB 切换标签  ·  B 主页
+Enter/Space Toggle  ·  Arrows Navigate  ·  Esc Home	Enter/空格 开关  ·  方向键 导航  ·  Esc 主页
+External mod ({}) bypassed — Clean Session ON	外部模组（{}）已绕过 — 纯净会话开启
+External mod active ({}) — LMB toasts paused (Auto)	外部模组已启用（{}）— LMB 通知已暂停（自动）
+External mod active ({}) — LMB toasts forced On	外部模组已启用（{}）— LMB 通知强制开启
+External mod active ({}) — LMB toasts Off	外部模组已启用（{}）— LMB 通知已关闭
+A Toggle  ·  Left/Right Adjust  ·  Y Import  ·  LB/RB Tabs  ·  B Home	A 开关  ·  左/右 调整  ·  Y 导入  ·  LB/RB 切换标签  ·  B 主页
+Enter/Space Toggle  ·  Left/Right Adjust  ·  Up/Down Scroll  ·  Esc Home	Enter/空格 开关  ·  左/右 调整  ·  上/下 滚动  ·  Esc 主页
+Cache override in use	正在使用缓存覆盖路径
+Unexpected cache entry	意外的缓存条目
+Mounted cache entry	已挂载的缓存条目
+Cache size overflow	缓存大小溢出
+Cache reparse point	缓存重解析点
+Missing name	缺少名称
+Old cache may be active	旧缓存可能仍在使用
+Click again to delete {} old v0.5 cache	再次点击以删除 {} 旧版 v0.5 缓存
+Old v0.5 cache · {}	旧版 v0.5 缓存 · {}
+Clean up old v0.5 shader cache · {}	清理旧版 v0.5 着色器缓存 · {}
+Beer RR needs an NVIDIA RTX GPU (it runs on DLSS Ray Reconstruction)	Beer RR 需要 NVIDIA RTX 显卡（它依赖 DLSS 光线重建运行）
+Inactive: needs RTX + DLSS + Ray Reconstruction	未生效：需要 RTX + DLSS + 光线重建
+Beer RR enabled: DLSS + Ray Reconstruction + RT Quality ({}) + Raw Reflections	Beer RR 已启用：DLSS + 光线重建 + 光追质量（{}）+ 原始反射
+The launcher exited with code {}	启动器退出，代码 {}
+Relaunch Without Mods	不使用模组重新启动
+Missing launcher executable name	缺少启动器可执行文件名
+Cannot find launcher executable	找不到启动器可执行文件
+Commit limit {} GB	提交限制 {} GB
+Total commit limit ({} MiB) meets 24 GB recommendation.	总提交限制（{} MiB）满足 24 GB 推荐值。
+The commit limit is still {} GB. After the restart it is at least {} GB, enough for shader compilation.	提交限制仍为 {} GB。重启后至少为 {} GB，足以编译着色器。
+Reboot Windows once	重启 Windows 一次
+Low commit limit ({} GB)	提交限制过低（{} GB）
+Windows can hand out only RAM + pagefile ({} MiB here, the commit limit). Compiling the game's shaders needs about 24 GB of it; below that the game can crash with out-of-memory. Fix pagefile (Admin) sets a 16-32 GB pagefile on the system drive and keeps 8 GB of disk free; reboot once afterwards. Manual opens the Windows performance options.	Windows 可分配的内存仅为物理内存 + 页面文件（此处 {} MiB，即提交限制）。编译游戏着色器大约需要 24 GB；低于该值游戏可能因内存不足而崩溃。“修复页面文件（管理员）”会在系统盘设置 16–32 GB 的页面文件并保留 8 GB 可用磁盘空间；之后重启一次。手动模式会打开 Windows 性能选项。
+Increase Windows pagefile to >= 24 GB	将 Windows 页面文件提高到 >= 24 GB
+Older NVIDIA driver ({})	NVIDIA 驱动较旧（{}）
+NVIDIA driver {} is older than recommended (576.00+). Updating is recommended if you hit DXGI or DLSS issues.	NVIDIA 驱动 {} 低于推荐版本（576.00+）。如果遇到 DXGI 或 DLSS 问题，建议更新驱动。
+Update NVIDIA driver to 576.00+	将 NVIDIA 驱动更新到 576.00+
+NVIDIA driver {}	NVIDIA 驱动 {}
+Driver {} is supported.	驱动 {} 受支持。
+NVIDIA shader heap too small ({} MiB)	NVIDIA 着色器堆过小（{} MiB）
+Current NVIDIA shader heap is {} MiB (< {} MiB). Increase it to prevent 0x887A0005 Device Removed crashes.	当前 NVIDIA 着色器堆为 {} MiB（< {} MiB）。请增大它以防止 0x887A0005“设备已移除”崩溃。
+Fix NVIDIA shader heap	修复 NVIDIA 着色器堆
+NVIDIA shader heap {} MiB	NVIDIA 着色器堆 {} MiB
+Shader heap ({} MiB) is adequate.	着色器堆（{} MiB）充足。
+Hardware-accelerated GPU scheduling (HAGS) is Off	硬件加速 GPU 计划（HAGS）已关闭
+Frame Generation requires Windows Hardware-accelerated GPU scheduling (HAGS) to be enabled.	帧生成需要启用 Windows 硬件加速 GPU 计划（HAGS）。
+Enable HAGS in Windows Graphics Settings	在 Windows 图形设置中启用 HAGS
+Windows Developer Mode is Off	Windows 开发人员模式已关闭
+Enable Windows Developer Mode for Frame Generation and to avoid D3D12 background-caching CPU overhead.	启用 Windows 开发人员模式以使用帧生成，并避免 D3D12 后台缓存的 CPU 开销。
+Open Windows Developer Settings	打开 Windows 开发人员设置
+Perf tip: Enable Windows Developer Mode	性能提示：启用 Windows 开发人员模式
+Enabling Windows Developer Mode avoids D3D12 background-caching CPU overhead (non-blocking).	启用 Windows 开发人员模式可避免 D3D12 后台缓存的 CPU 开销（非阻塞）。
+RAM running at base JEDEC speed ({} MT/s)	内存运行在基础 JEDEC 速度（{} MT/s）
+Memory appears to be running at stock JEDEC speed without XMP/EXPO enabled, which reduces CPU frame times.	内存似乎运行在默认 JEDEC 速度，未启用 XMP/EXPO，这会降低 CPU 帧时间表现。
+Enable XMP/EXPO in BIOS	在 BIOS 中启用 XMP/EXPO
+Windows Power Plan is set to Power Saver	Windows 电源计划设置为节能模式
+Power Saver throttles CPU boost clocks and increases frame-time stutter. Switch to Balanced or High Performance.	节能模式会限制 CPU 睿频并加剧帧时间抖动。请切换到平衡或高性能模式。
+Open Windows Power Settings	打开 Windows 电源设置
+Game folder is missing {}	游戏文件夹缺少 {}
+{} has no {}. The game closes a few seconds after it starts without them.	{} 中没有 {}。缺少这些文件时，游戏会在启动几秒后关闭。
+{} has no {}.	{} 中没有 {}。
+Verify or reinstall the game files	验证或重新安装游戏文件
+Unsupported game build	不支持的游戏版本
+{} is {}; the supported build has {} bytes.	{} 为 {}；受支持的版本应为 {} 字节。
+Install the supported game build	安装受支持的游戏版本
+Game files present	游戏文件齐全
+{} holds every file the game needs.	{} 包含游戏所需的全部文件。
+The GPU driver reset or timed out. Check your NVIDIA shader heap (>= {} MiB) and GPU driver (>= {}), or clear the shader cache.	GPU 驱动重置或超时。请检查 NVIDIA 着色器堆（>= {} MiB）和 GPU 驱动（>= {}），或清除着色器缓存。
+Stack Buffer Overrun (0xC0000409)	堆栈缓冲区溢出（0xC0000409）
+The runtime exited with STATUS_STACK_BUFFER_OVERRUN. This is often caused by conflicting overlays, outdated drivers, or a corrupted shader cache.	运行时以 STATUS_STACK_BUFFER_OVERRUN 退出。这通常由冲突的叠加层、过时的驱动或损坏的着色器缓存引起。
+CPU Instruction Set Mismatch (0xC000001D)	CPU 指令集不匹配（0xC000001D）
+An illegal CPU instruction was encountered (commonly launching bin\larp-znver5.exe directly on an Intel or non-Zen 5 CPU). Launch through larp-launcher.exe or switch to the universal x86-64-v3 binary (bin\larp.exe).	遇到非法 CPU 指令（通常是在 Intel 或非 Zen 5 CPU 上直接启动 bin\larp-znver5.exe）。请通过 larp-launcher.exe 启动，或改用通用 x86-64-v3 版本（bin\larp.exe）。
+Unsupported CPU (NOCP / Missing AVX2+FMA)	不支持的 CPU（NOCP / 缺少 AVX2+FMA）
+This CPU does not advertise required x86-64-v3 (AVX2/FMA) features needed by the runtime.	此 CPU 不支持运行时所需的 x86-64-v3（AVX2/FMA）特性。
+Access Violation (0xC0000005)	访问冲突（0xC0000005）
+The game crashed with a memory access violation. Try clearing the shader cache or restoring your last working settings.	游戏因内存访问冲突而崩溃。请尝试清除着色器缓存或恢复上次可用的设置。
+Game exited unexpectedly ({})	游戏意外退出（{}）
+The game closed with a non-zero exit code. Review logs or create a problem report.	游戏以非零退出代码关闭。请查看日志或创建问题报告。
+ Mods or VISE were active during this session — try Relaunch Without Mods to rule out a mod crash.	 本次会话期间有模组或 VISE 处于活动状态 — 请尝试“不使用模组重新启动”以排除模组崩溃。
+Skipped faulting shader pipeline(s)	已跳过出错的着色器管线
+Forced x86-64-v3 CPU binary	已强制使用 x86-64-v3 CPU 版本
+Read only · {}	只读 · {}
+Requires a supported NVIDIA graphics card	需要受支持的 NVIDIA 显卡
+Restored clean-session proxies on startup: {}	启动时已恢复纯净会话代理：{}
+Cannot access NVIDIA profile folder	无法访问 NVIDIA 配置文件文件夹
+NVIDIA profile unavailable	NVIDIA 配置文件不可用
+Cannot start NVIDIA profile check · {}	无法开始 NVIDIA 配置文件检查 · {}
+lmb.toml unavailable: {}	lmb.toml 不可用：{}
+Settings unavailable · {}	设置不可用 · {}
+Shader check failed: {}	着色器检查失败：{}
+Pipeline catalog not carried: {}	未能迁移管线目录：{}
+Wait for the shader cache carry-over to finish	请等待着色器缓存迁移完成
+Carrying compiled pipelines into the new shader cache… {}%	正在将已编译管线迁移到新着色器缓存… {}%
+Carrying compiled pipelines into the new shader cache…	正在将已编译管线迁移到新着色器缓存…
+Could not save lmb.toml: {}	无法保存 lmb.toml：{}
+Could not start update check	无法开始检查更新
+Installed {} · {}	已安装 {} · {}
+Up to date ({})	已是最新（{}）
+Update available ({})	有可用更新（{}）
+Offline · update check unavailable	离线 · 无法检查更新
+Could not save changes: {}	无法保存更改：{}
+Could not save · close the game first	无法保存 · 请先关闭游戏
+Could not save · lmb.toml changed outside the launcher	无法保存 · lmb.toml 已在启动器外被修改
+Could not save lmb.toml · {}	无法保存 lmb.toml · {}
+Could not save changes	无法保存更改
+Could not read lmb.toml · {}	无法读取 lmb.toml · {}
+Game started before unsaved edits could be written · edit in F10	游戏在未保存的更改写入前已启动 · 请在 F10 中编辑
+Game started · unsaved launcher edits couldn't be written (use F10)	游戏已启动 · 未能写入启动器中未保存的更改（请使用 F10）
+{} applied	{} 已应用
+Overridden by [overrides]	已被 [overrides] 覆盖
+{} DLC enabled · removed the {} override that was blocking your DLC choices	{} DLC 已启用 · 已移除阻碍你 DLC 选择的 {} 覆盖项
+{} DLC disabled · removed the {} override that was blocking your DLC choices	{} DLC 已禁用 · 已移除阻碍你 DLC 选择的 {} 覆盖项
+{} DLC enabled	{} DLC 已启用
+{} DLC disabled	{} DLC 已禁用
+Enter a valid value for {}	请输入 {} 的有效值
+Could not keep typed value: {}	无法保留输入的值：{}
+NVIDIA profile check stopped	NVIDIA 配置文件检查已停止
+NVIDIA profile check failed: {}	NVIDIA 配置文件检查失败：{}
+Profile check failed · {}	配置文件检查失败 · {}
+Health checks failed: {}	健康检查失败：{}
+Update available: {}	有可用更新：{}
+Update check failed: {}	更新检查失败：{}
+Update check failed · {}	更新检查失败 · {}
+Freed {} from old v0.5 shader cache	已从旧版 v0.5 着色器缓存释放 {}
+Report saved · {}	报告已保存 · {}
+NVIDIA shader heap set to {} MB	NVIDIA 着色器堆已设为 {} MB
+NVIDIA shader heap · {}	NVIDIA 着色器堆 · {}
+Granted — reboot once, then launch as Administrator (or use a standard user account).	已授予 — 请重启一次，然后以管理员身份启动（或使用标准用户账户）。
+Rolled back {} files · previous version & lmb.toml restored	已回滚 {} 个文件 · 已恢复上一版本和 lmb.toml
+Updated {} files · saves and lmb.toml kept · Restart the launcher	已更新 {} 个文件 · 存档和 lmb.toml 已保留 · 请重启启动器
+Shader cache cleared · {}	着色器缓存已清除 · {}
+Moved shader cache ({}) beside launcher	已将着色器缓存（{}）移到启动器旁
+Old shader cache deleted · {}	旧着色器缓存已删除 · {}
+Copied {} save files · {} kept	已复制 {} 个存档文件 · 保留 {} 个
+Saves backed up · {}	存档已备份 · {}
+No saves to back up yet	尚无存档可备份
+VISE v{} installed ({} files)	已安装 VISE v{}（{} 个文件）
+ · vise-mnk.asi paused for LMB KB&M	 · 已为 LMB 键鼠功能暂停 vise-mnk.asi
+ · old xinput backed up	 · 已备份旧版 xinput
+Checked VISE release	已检查 VISE 发行版
+VISE v{} available — click Update to install	VISE v{} 可用 — 点击“更新”安装
+VISE is up to date (v{})	VISE 已是最新（v{}）
+Rolled back VISE to v{}	已将 VISE 回滚到 v{}
+Installed VISE v{} from archive	已从压缩包安装 VISE v{}
+Installed {} -> {} · Click Install VISE above	已安装 {} -> {} · 请点击上方“安装 VISE”
+Installed {} -> {}	已安装 {} -> {}
+Installed {} mod items	已安装 {} 个模组项目
+Play now · Retry in Tools · {}	立即游玩 · 在工具中重试 · {}
+Select the game folder	选择游戏文件夹
+No game found in that folder. Select the folder that holds the game.	该文件夹中未找到游戏。请选择包含游戏的文件夹。
+Path encoding	路径编码
+Select a folder without quotes	请选择不带引号的文件夹
+Select an existing folder	请选择现有文件夹
+Shader cache folder saved	着色器缓存文件夹已保存
+Could not update the MFG Unlocker	无法更新 MFG Unlocker
+MFG Unlocker setup is unavailable	MFG Unlocker 安装程序不可用
+Downloading MFG-Unlocker 1.7.3	正在下载 MFG-Unlocker 1.7.3
+Configured Streamline frame generation	已配置 Streamline 帧生成
+Installed MFG Unlocker · bin\mfg\{}	已安装 MFG Unlocker · bin\mfg\{}
+Reset MFG Unlocker to Auto	已将 MFG Unlocker 重置为自动
+No MFG Unlocker DLL found in bin\mfg	在 bin\mfg 中未找到 MFG Unlocker DLL
+Removed {}	已移除 {}
+Imported {}	已导入 {}
+Removed {} from preset	已从预设移除 {}
+Cannot write preset file	无法写入预设文件
+Exported preset · {}	已导出预设 · {}
+Custom larp.exe hash bypass enabled	已启用自定义 larp.exe 哈希绕过
+Custom larp.exe hash bypass disabled	已禁用自定义 larp.exe 哈希绕过
+Custom larp.exe bypass ON (SHA-256 verification skipped)	自定义 larp.exe 绕过已开启（已跳过 SHA-256 校验）
+Custom larp.exe bypass OFF (strict verification active)	自定义 larp.exe 绕过已关闭（严格校验已启用）
+No files selected	未选择文件
+GPU preference: {}	GPU 偏好：{}
+Game Bar registration: {}	Game Bar 注册：{}
+Clean Session enabled	纯净会话已启用
+{} shader pipeline(s) skipped next launch	下次启动将跳过 {} 条着色器管线
+No saved settings to restore yet	尚无已保存的设置可恢复
+Restored settings from {}	已从 {} 恢复设置
+Reload	重新加载
+Could not start the game · {}	无法启动游戏 · {}
+Custom larp.exe bypass active — binary SHA-256 verification is skipped	自定义 larp.exe 绕过已生效 — 已跳过二进制 SHA-256 校验
+Disable bypass	禁用绕过
+{} old shader file(s) moved to {}	{} 个旧着色器文件已移到 {}
+Restore shaders	恢复着色器
+Reset tree_tessellation_enabled to Off	已将 tree_tessellation_enabled 重置为关闭
+Settings moved to lmb.toml · {} kept	设置已迁移到 lmb.toml · 已保留 {}
+{} → {} available	{} → {} 可用
+{} → {} available · {}	{} → {} 可用 · {}
+Later	稍后
+Achievement toasts · {}	成就通知 · {}
+Achievement volume · {}%	成就音量 · {}%
+Achievement position · {}	成就位置 · {}
+Progress reset · backup saved ({})	进度已重置 · 已保存备份（{}）
+Click Reset again within 5s to confirm (backup saved)	请在 5 秒内再次点击重置以确认（已保存备份）
+VISE Mod Loader enabled	VISE 模组加载器已启用
+VISE Mod Loader paused	VISE 模组加载器已暂停
+VISE Trainer Menu (F4) enabled	VISE 修改器菜单（F4）已启用
+VISE Trainer Menu (F4) disabled	VISE 修改器菜单（F4）已禁用
+Press Sure? within 5s to remove {}	请在 5 秒内按“确定？”以移除 {}
+Conflict no longer present	冲突已不存在
+Cancel: {}	取消：{}
+Skipped release version	已跳过此发行版本
+Skipped {}	已跳过 {}
+Skipped {} · Newer releases will still notify	已跳过 {} · 更新的版本仍会通知
+No previous update backup available	没有可用的上次更新备份
+Rolling back previous update	正在回滚上次更新
+Cannot open {}	无法打开 {}
+Clearing shader cache	正在清除着色器缓存
+Create a report first	请先创建报告
+Desktop shortcuts unavailable during smoke tests	冒烟测试期间无法创建桌面快捷方式
+NVIDIA GPU required for shader heap fix	修复着色器堆需要 NVIDIA GPU
+NVIDIA profile tools need Windows	NVIDIA 配置文件工具需要 Windows
+2 MB Large Pages setup requires Windows	2 MB 大页设置需要 Windows
+The pagefile fix requires Windows	页面文件修复需要 Windows
+No Steam account found. Sign into Steam once and restart the launcher.	未找到 Steam 账户。请登录一次 Steam 并重启启动器。
+Cannot locate launcher executable	找不到启动器可执行文件
+Close: unsaved changes dropped: {}	关闭：已丢弃未保存的更改：{}
+Select target executable	选择目标可执行文件
+Refresh	刷新
+Cannot reset launch progress	无法重置启动进度
+Press Esc to quit	按 Esc 退出
+Action failed: {}	操作失败：{}
+Already up to date (checked {} sources)	已是最新（已检查 {} 个来源）
+Beer RR (Crisp Reflections) ✓	Beer RR（清晰反射）✓
+Beer RR (Raw Reflections) ✓	Beer RR（原始反射）✓
+Set the frame generation multiplier to Off or allow Frame Warp with FG	将帧生成倍率设为关闭，或允许 Frame Warp 与帧生成同时使用
+Set {} to {}	将{}设为{}
+Experimental latency	实验性延迟
+DLL	DLL
+{} disabled	{} 已禁用
+Empty · {}	空 · {}
+bin\scripts\ · VISE Luau script (hot-reloads from bin\scripts\)	bin\scripts\ · VISE Luau 脚本（从 bin\scripts\ 热重载）
+bin\mods\stream\ · RAGE9 stream override	bin\mods\stream\ · RAGE9 流覆盖
+Luau Script · {} · {}	Luau 脚本 · {} · {}
+off	关闭
+on	开启
+Compatibility Runtime	兼容性运行时
+Display	显示
+Frame Generation	帧生成
+Advanced	高级
+Simple	简单
+144 Hz VRR → 69 base / ~138 shown	144 Hz VRR → 69 基础 / ~138 显示
+Third-party frame limiter	第三方帧率限制器
+Conflicts with Streamline · 	与 Streamline 冲突 · 
+Generates one extra frame between each rendered frame. Input latency stays close to the base frame rate.	每渲染一帧额外生成一帧。输入延迟接近基础帧率。
+Your display runs at 144 Hz with VRR. 69 base fps doubles to ~138 shown, which stays inside the VRR window with headroom.	显示器以 144 Hz VRR 运行。69 基础帧率翻倍至约 138 显示帧，仍处于 VRR 范围内并留有余量。
+PERFORMANCE COST	性能开销
++0.9 ms GPU	+0.9 ms GPU
++310 MB VRAM	+310 MB 显存
+Low impact on PS5 Pro preset	对 PS5 Pro 预设影响较小
+VISE In-Game Trainer (F4 / Insert)	VISE 游戏内修改器（F4 / Insert）
+Luau script engine · Toggle off if mouse look feels locked	Luau 脚本引擎 · 如果视角锁定，请关闭
+VISE KB&M plugin · Keep off while LMB native KB&M is enabled	VISE 键鼠插件 · 启用 LMB 原生键鼠时请保持关闭
+Non-destructive RAGE9 stream asset loader	非破坏性 RAGE9 流资源加载器
+Kerosene trainer plugin	Kerosene 修改器插件
+External KB&M mod (may conflict with LMB built-in KB&M)	外部键鼠模组（可能与 LMB 内置键鼠冲突）
+ReShade DX12 overlay · auto-pairs with VISE DX12 mode	ReShade DX12 叠加层 · 自动与 VISE DX12 模式配对
+OptiScaler DXGI upscaler proxy	OptiScaler DXGI 超分代理
+DirectX proxy DLL in bin\	bin\ 中的 DirectX 代理 DLL
+External winmm.dll proxy (check Skodar / Frame Warp compatibility)	外部 winmm.dll 代理（请检查 Skodar / Frame Warp 兼容性）
+In-game trainer plugin	游戏内修改器插件
+ASI plugin loaded via VISE	通过 VISE 加载的 ASI 插件
+Non-destructive VFS stream override	非破坏性 VFS 流覆盖
+ReShade add-on or visual preset	ReShade 附加组件或视觉预设
+Native x64 mod DLL loaded by LMB	由 LMB 加载的原生 x64 模组 DLL
+System proxy DLL in bin\	bin\ 中的系统代理 DLL
+VISE Core	VISE 核心
+VISE VFS	VISE VFS
+Stream override pack ({} files)	流覆盖包（{} 个文件）
+RAGE9 stream override	RAGE9 流覆盖
+ReShade Add-on	ReShade 附加组件
+ReShade / RenoDX visual add-on	ReShade / RenoDX 视觉附加组件
+ReShade Preset	ReShade 预设
+DLL Proxy	DLL 代理
+LMB Native	LMB 原生
+vise-mnk.asi conflicts with LMB KB&M	vise-mnk.asi 与 LMB 键鼠冲突
+Both VISE MnK and LMB built-in KB&M are enabled, which can cause double input or camera locks.	VISE 键鼠和 LMB 内置键鼠同时启用，可能导致双重输入或视角锁定。
+Disable vise-mnk.asi	禁用 vise-mnk.asi
+TrueKeys conflicts with LMB KB&M	TrueKeys 与 LMB 键鼠冲突
+Running TrueKeys alongside LMB built-in KB&M causes input smoothing and forced melee.	同时运行 TrueKeys 和 LMB 内置键鼠会导致输入平滑和强制近战。
+Disable {}	禁用 {}
+Duplicate ViceHook.dll alongside VISE	VISE 旁存在重复的 ViceHook.dll
+VISE already bundles ViceHook compatibility. A second ViceHook.dll can hide menu rows or crash.	VISE 已内置 ViceHook 兼容层。第二个 ViceHook.dll 可能导致菜单项隐藏或崩溃。
+Disable External ViceHook.dll	禁用外部 ViceHook.dll
+Duplicate mod '{}' in two folders	两个文件夹中存在重复的模组“{}”
+Found in both '{}' and '{}'. Keep only one copy to avoid double-loading.	同时存在于“{}”和“{}”。请只保留一份以避免重复加载。
+Keep One Copy	只保留一份
+ReShade dxgi.dll slot conflict	ReShade dxgi.dll 插槽冲突
+Moving ReShade from bin\dxgi.dll to bin\d3d12.dll avoids PandaMart phone freezes and OptiScaler clashes.	将 ReShade 从 bin\dxgi.dll 移到 bin\d3d12.dll 可避免 PandaMart 手机卡死和 OptiScaler 冲突。
+Move ReShade to d3d12.dll	将 ReShade 移到 d3d12.dll
+External bin\winmm.dll proxy conflict	外部 bin\winmm.dll 代理冲突
+External winmm.dll hooks conflict with LMB built-in frame generation, Skodar, or VISE.	外部 winmm.dll 钩子会与 LMB 内置帧生成、Skodar 或 VISE 冲突。
+Disable winmm.dll	禁用 winmm.dll
+Foreign bin\xinput1_4.dll detected	检测到非 VISE 的 bin\xinput1_4.dll
+A non-VISE xinput1_4.dll is in bin\. Installing VISE will safely back it up to xinput1_4.dll.pre-vise.bak.	bin\ 中存在非 VISE 的 xinput1_4.dll。安装 VISE 时会将其安全备份为 xinput1_4.dll.pre-vise.bak。
+Dual copy of '{}'	“{}”存在双重副本
+Both an enabled and disabled copy exist for {}. Clean the disabled duplicate before toggling.	{} 同时存在已启用和已禁用的副本。切换前请清理已禁用的重复项。
+Clean Duplicate	清理重复项
+VISE is paused — scripts & plugins won't load	VISE 已暂停 — 脚本和插件将不会加载
+Turn VISE back ON to load your installed scripts, plugins, and stream assets.	重新开启 VISE 以加载已安装的脚本、插件和流资源。
+Enable VISE	启用 VISE
+ReShade add-on needs ReShade DX12	ReShade 附加组件需要 ReShade DX12
+Drop ReShade's dxgi.dll (or d3d12.dll) onto the launcher so your .addon64 add-on can load.	将 ReShade 的 dxgi.dll（或 d3d12.dll）拖到启动器上，以便加载你的 .addon64 附加组件。
+Protected VISE core file cannot be toggled individually	受保护的 VISE 核心文件不能单独开关
+Mod file no longer exists on disk	模组文件已不在磁盘上
+Missing parent directory	缺少父目录
+Unsupported mod folder '{}'	不支持的模组文件夹“{}”
+Protected VISE core file cannot be removed individually	受保护的 VISE 核心文件不能单独移除
+Use the VISE Master toggle to disable core VISE files	请使用 VISE 总开关来禁用 VISE 核心文件
+Refusing to delete file outside managed mod directories	拒绝删除受管理模组目录之外的文件
+This notice does not have an automatic fix	此提示没有自动修复方案
+Disabled vise-mnk.asi	已禁用 vise-mnk.asi
+Missing parent	缺少父目录
+Disabled {}	已禁用 {}
+Disabled duplicate ViceHook.dll	已禁用重复的 ViceHook.dll
+Disabled duplicate copy of {}	已禁用 {} 的重复副本
+Moved ReShade to bin\d3d12.dll	已将 ReShade 移到 bin\d3d12.dll
+Disabled bin\winmm.dll	已禁用 bin\winmm.dll
+Cleaned disabled duplicate copy	已清理禁用的重复副本
+VISE enabled	VISE 已启用
+Trainer	修改器
+ASI Plugin	ASI 插件
+Visual	视觉
+Native DLL	原生 DLL
+Proxy DLL	代理 DLL
+Empty filename	文件名为空
+Invalid relative path segment	无效的相对路径片段
+Filename '{}' contains forbidden characters	文件名“{}”包含禁用字符
+Filename '{}' contains control characters	文件名“{}”包含控制字符
+Filename '{}' cannot end with a dot or space	文件名“{}”不能以点或空格结尾
+Filename '{}' uses a reserved Windows device name	文件名“{}”使用了 Windows 保留设备名
+Non-UTF-8 path segment	非 UTF-8 路径片段
+Unsafe path component in '{}'	“{}”中包含不安全的路径组件
+Empty relative path	相对路径为空
+Source path does not exist	源路径不存在
+Destination already exists ({})	目标已存在（{}）
+Could not move '{}' without overwriting	无法在不覆盖的情况下移动“{}”
+Refusing to move symlink	拒绝移动符号链接
+Destination already exists	目标已存在
+Cannot replace protected engine or launcher executables	无法替换受保护的引擎或启动器可执行文件
+Cannot overwrite protected engine or GPU SDK runtime DLLs	无法覆盖受保护的引擎或 GPU SDK 运行时 DLL
+Drop the full VISE Runner Bundle .zip instead of a loose vise_core.dll	请拖入完整的 VISE Runner Bundle .zip，而不是单独的 vise_core.dll
+Use the VISE installer on the Mods tab instead of dropping a loose xinput1_4.dll	请使用“模组”页中的 VISE 安装器，而不是拖入单独的 xinput1_4.dll
+Blocked loose winmm.dll proxy (conflicts with built-in frame generation and Skodar)	已阻止单独的 winmm.dll 代理（与内置帧生成和 Skodar 冲突）
+Refusing to touch files inside your game folder ({}). Keep mods inside the launcher folder.	拒绝修改游戏文件夹内的文件（{}）。请将模组放在启动器文件夹内。
+'{}' is already installed in '{}'. Remove or disable the existing copy first so it is not loaded twice.	“{}”已安装在“{}”中。请先移除或禁用现有副本，以免重复加载。
+Both bin\dxgi.dll and bin\d3d12.dll are already occupied by other proxies	bin\dxgi.dll 和 bin\d3d12.dll 都已被其他代理占用
+bin\dxgi.dll is already in use — installed ReShade as safe alias bin\d3d12.dll	bin\dxgi.dll 已被占用 — 已将 ReShade 安装为安全别名 bin\d3d12.dll
+bin\dxgi.dll already exists. Disable or move ReShade to d3d12.dll before installing another dxgi.dll proxy.	bin\dxgi.dll 已存在。请先禁用 ReShade 或将其移到 d3d12.dll，再安装其他 dxgi.dll 代理。
+Skipped installer '{}' (never auto-executed for safety)	已跳过安装程序“{}”（出于安全从不自动执行）
+Refusing to install executable/script '{}'. Extract or inspect third-party installers manually.	拒绝安装可执行文件/脚本“{}”。请手动解压或检查第三方安装程序。
+Skipped bundled '{}' because VISE already provides built-in ViceHook compatibility	已跳过内置的“{}”，因为 VISE 已提供内置 ViceHook 兼容层
+Only PE-verified ReShade d3d12.dll proxies may be installed to bin\d3d12.dll	仅允许将经过 PE 验证的 ReShade d3d12.dll 代理安装到 bin\d3d12.dll
+VISE already includes built-in ViceHook compatibility; drop your .asi plugins directly.	VISE 已包含内置 ViceHook 兼容层；请直接拖入 .asi 插件。
+Installed standalone ViceHook.dll to mods\ (installing VISE is recommended for full compatibility)	已将独立 ViceHook.dll 安装到 mods\（建议安装 VISE 以获得完整兼容性）
+Unsupported file type '{}'. Drop .zip, .luau, .lua, .asi, .dll, .addon64, ReShade preset .ini, or RAGE9 stream assets.	不支持的文件类型“{}”。请拖入 .zip、.luau、.lua、.asi、.dll、.addon64、ReShade 预设 .ini 或 RAGE9 流资源。
+Skipped installer '{}' inside '{}' (never auto-executed for safety)	已跳过安装程序“{}”（位于“{}”中；出于安全从不自动执行）
+Skipped bundled '{}' from '{}' (VISE provides built-in ViceHook support)	已跳过内置的“{}”（来自“{}”；VISE 提供内置 ViceHook 兼容层）
+{} ('{}' inside '{}')	{}（“{}”位于“{}”中）
+Invalid or corrupt .zip archive	.zip 压缩包无效或已损坏
+Archive contains too many files ({} > {})	压缩包包含过多文件（{} > {}）
+Refusing symlink inside .zip archive	拒绝 .zip 压缩包内的符号链接
+Refusing unsafe path (Zip-Slip) inside .zip archive	拒绝 .zip 压缩包内的不安全路径（Zip-Slip）
+Archive extracted size exceeds safety limit (2 GiB)	压缩包解压后大小超过安全限制（2 GiB）
+Corrupt or mismatched entry size in .zip archive	.zip 压缩包中的条目损坏或大小不匹配
+Folder contains too many files	文件夹包含过多文件
+Folder exceeds safety size limit	文件夹超过安全大小限制
+No files selected to import	未选择要导入的文件
+Cannot read '{}'	无法读取“{}”
+Invalid mod filename	无效的模组文件名
+Invalid companion filename	无效的配套文件名
+Standalone config file '{}' must be dropped together with its mod (or be a ReShade preset .ini)	独立配置文件“{}”必须与其模组一起拖入（或为 ReShade 预设 .ini）
+No supported mod files found in the selected items	所选项目中未找到受支持的模组文件
+SHA256SUMS.txt line {} has invalid SHA-256 digest	SHA256SUMS.txt 第 {} 行的 SHA-256 摘要无效
+SHA256SUMS.txt line {} is missing a filename	SHA256SUMS.txt 第 {} 行缺少文件名
+Invalid VISE release JSON	VISE 发行版 JSON 无效
+Missing tag_name in VISE release JSON	VISE 发行版 JSON 缺少 tag_name
+Empty VISE tag_name	VISE tag_name 为空
+VISE release JSON missing assets array	VISE 发行版 JSON 缺少 assets 数组
+No Windows x64 VISE Runner Bundle .zip found in release	发行版中未找到 Windows x64 VISE Runner Bundle .zip
+Could not find latest VISE release tag in GitHub release page	无法在 GitHub 发行页面找到最新 VISE 标签
+Custom VISE release URL check failed	自定义 VISE 发行地址检查失败
+VISE GitHub API ({}) and HTML release fallback both failed; use Import ZIP… for offline install	VISE GitHub API（{}）和 HTML 发行页面回退均失败；请使用“导入 ZIP…”进行离线安装
+Failed to download {}	下载 {} 失败
+VISE archive must be a regular .zip file	VISE 压缩包必须是常规 .zip 文件
+VISE archive exceeds maximum allowed size (100 MiB)	VISE 压缩包超过最大允许大小（100 MiB）
+Unsafe path (Zip-Slip) in VISE archive	VISE 压缩包中存在不安全路径（Zip-Slip）
+Could not parse existing vise-install-state.json	无法解析现有的 vise-install-state.json
+No previous VISE version cached for rollback	没有可回滚的已缓存旧版 VISE
+Cached VISE rollback is empty	缓存的 VISE 回滚内容为空
+VISE archive SHA-256 mismatch (expected {}, got {})	VISE 压缩包 SHA-256 不匹配（期望 {}，实际 {}）
+Could not open VISE bundle as a .zip archive	无法将 VISE 包作为 .zip 压缩包打开
+VISE archive contains too many entries ({} > {})	VISE 压缩包包含过多条目（{} > {}）
+Refusing symlink inside VISE archive	拒绝 VISE 压缩包内的符号链接
+Duplicate path '{}' in VISE archive	VISE 压缩包中路径“{}”重复
+VISE archive extracted size exceeds limit (256 MiB)	VISE 压缩包解压后大小超过限制（256 MiB）
+Truncated or overlong entry '{}' in VISE archive	VISE 压缩包中的条目“{}”被截断或过长
+Archive is not a VISE Runner Bundle (missing vise-bundle.json)	压缩包不是 VISE Runner Bundle（缺少 vise-bundle.json）
+Archive is missing vise_core.dll	压缩包缺少 vise_core.dll
+Archive is missing xinput1_4.dll	压缩包缺少 xinput1_4.dll
+Staged xinput1_4.dll failed 64-bit PE verification	暂存的 xinput1_4.dll 未通过 64 位 PE 验证
+VISE bundle SHA256SUMS.txt lists missing file '{}'	VISE 包的 SHA256SUMS.txt 列出了不存在的文件“{}”
+VISE bundle integrity failure on '{}': SHA-256 mismatch	VISE 包完整性校验失败（“{}”）：SHA-256 不匹配
+Could not parse vise-bundle.json	无法解析 vise-bundle.json
+VISE is not installed	未安装 VISE
+bin\xinput1_4.dll does not belong to VISE; refusing to pause a foreign proxy	bin\xinput1_4.dll 不属于 VISE；拒绝暂停外部代理
+VISE Trainer Menu plugin (vise-menu.asi) not found	未找到 VISE 修改器菜单插件（vise-menu.asi）
+Two MFG proxies installed. Keep one DLL to avoid loading both.	已安装两个 MFG 代理。请只保留一个 DLL，以免同时加载。
+Low RAM	内存不足
+RTX 50 cards have built-in multi frame generation. Turn off MFG Unlocker.	RTX 50 显卡内置多帧生成。请关闭 MFG 解锁器。
+MFG Unlocker needs an installed DLL. Check the path or turn it off.	MFG 解锁器需要已安装的 DLL。请检查路径或将其关闭。
+Ultra RT GI may exceed GPU VRAM	超高质量光追全局光照可能超出 GPU 显存
+Detected {} MiB VRAM. Ultra RT GI can add significant VRAM use.	检测到 {} MiB 显存。超高质量光追全局光照会显著增加显存占用。
+Turn off Ultra RT GI	关闭超高质量光追全局光照
+Movies = Off breaks in-game TVs	电影 = 关闭会破坏游戏内电视
+Turning off all movies causes black or silent in-game television screens. Use 'intro' to skip only startup logos.	关闭所有影片会导致游戏内电视黑屏或无声。使用“intro”仅跳过启动标志。
+Set Movies to Skip Intro Only	将电影设为仅跳过开场
+Shader Replace is On but bin/shader-replace is empty or missing	着色器替换已开启，但 bin/shader-replace 为空或不存在
+No .dxil files were found in bin/shader-replace. Switch to Auto to use translated shaders cleanly.	bin/shader-replace 中未找到 .dxil 文件。请切换到自动以正常使用已翻译的着色器。
+Set Shader Replace to Auto	将着色器替换设为自动
+Tree Tessellation is enabled	树木曲面细分已启用
+Tree Tessellation causes severe GPU overhead on foliage and is disabled by default in v0.7.0.	树木曲面细分会给植被带来严重的 GPU 开销，v0.7.0 起默认禁用。
+Disable Tree Tessellation	禁用树木曲面细分
+Updated to {} — saves, settings, and shader cache kept (no recompile needed).	已更新到 {} — 存档、设置和着色器缓存均已保留（无需重新编译）。
+New shader version ({}) — custom shader cache folder kept; shaders recompile on next launch.	新的着色器版本（{}）— 已保留自定义着色器缓存文件夹；下次启动时将重新编译着色器。
+New shader version ({}) — started a fresh shader cache; old cache can be cleaned up in Tools.	新的着色器版本（{}）— 已启用全新着色器缓存；旧缓存可在“工具”中清理。
+New shader version ({}) — started a fresh shader cache.	新的着色器版本（{}）— 已启用全新着色器缓存。
+Select a frame generator supported by your GPU. This backend requires an NVIDIA RTX GPU	请选择你的 GPU 支持的帧生成器。此外端需要 NVIDIA RTX 显卡
+Enable hardware-accelerated GPU scheduling (HAGS) or turn off frame generation	请启用硬件加速 GPU 计划（HAGS）或关闭帧生成
+Install the Streamline DLLs in bin/streamline or turn off frame generation	请将 Streamline DLL 安装到 bin/streamline，或关闭帧生成
+Install the DLSS-G DLL (nvngx_dlssg.dll) or turn off frame generation	请安装 DLSS-G DLL（nvngx_dlssg.dll），或关闭帧生成
+Select a different backend. Native NGX frame generation requires RTX 40 or 50	请选择其他后端。原生 NGX 帧生成需要 RTX 40 或 50
+Install libxess_fg.dll in bin/xess or turn off frame generation	请将 libxess_fg.dll 安装到 bin/xess，或关闭帧生成
+Frame generation requires an active upscaler (use DLSS + DLAA, FSR, or XeSS for native resolution)	帧生成需要启用超分辨率（原生分辨率请使用 DLSS + DLAA、FSR 或 XeSS）
+Frame generation backend is off. Select a backend or turn off the multiplier	帧生成后端已关闭。请选择后端或关闭倍率
+Streamline on RTX 20/30 requires the external MFG Unlocker in bin/mfg, enabled with Frame Warp off	RTX 20/30 上的 Streamline 需要 bin/mfg 中的外部 MFG 解锁器，并在关闭 Frame Warp 时启用
+Forced MFG needs a compatible unlocker DLL in bin/mfg and Frame Warp off. Use 2x	强制 MFG 需要 bin/mfg 中兼容的解锁器 DLL 并关闭 Frame Warp。请使用 2x
+VSync at 60 Hz or below limits frame generation to 2x	60 Hz 或以下的垂直同步会将帧生成限制为 2x
+3x and higher need the MFG Unlocker enabled and Frame Warp off on RTX 40	在 RTX 40 上，3x 及以上需要启用 MFG 解锁器并关闭 Frame Warp
+This backend supports up to 2x	此外端最高支持 2x
+XeSS 3x and 4x require Intel Arc	XeSS 3x 和 4x 需要 Intel Arc
+XeSS supports up to 4x on Intel Arc	XeSS 在 Intel Arc 上最高支持 4x
+Use an NVIDIA RTX GPU or disable DLSS 5 NR	请使用 NVIDIA RTX 显卡或禁用 DLSS 5 NR
+Using FP16 because bin/dlssnr/fp8 is missing	由于缺少 bin/dlssnr/fp8，正在使用 FP16
+RTX 20/30/40 requires FP16	RTX 20/30/40 需要 FP16
+Install the model in bin/dlssnr/fp8 or bin/dlssnr/fp16	请将模型安装到 bin/dlssnr/fp8 或 bin/dlssnr/fp16
+Install the FP8 model in bin/dlssnr/fp8 or select an installed build	请将 FP8 模型安装到 bin/dlssnr/fp8，或选择已安装的版本
+Install the FP16 model in bin/dlssnr/fp16	请将 FP16 模型安装到 bin/dlssnr/fp16
+Select DLSS upscaling to enable DLSS 5 NR	选择 DLSS 超分辨率以启用 DLSS 5 NR
+Select FSR or XeSS. DLSS requires an NVIDIA RTX GPU	请选择 FSR 或 XeSS。DLSS 需要 NVIDIA RTX 显卡
+Select DLSS upscaling or turn off Ray Reconstruction	请选择 DLSS 超分辨率或关闭光线重建
+Use Streamline at 2x or higher on RTX 20/30 or 3x or higher on RTX 40, with the unlocker available and Frame Warp off	在 RTX 20/30 上使用 2x 或更高的 Streamline，或在 RTX 40 上使用 3x 或更高，并确保解锁器可用且关闭 Frame Warp
+Frame Warp requires an NVIDIA RTX GPU. Set latency mode to Off on this GPU	Frame Warp 需要 NVIDIA RTX 显卡。在此 GPU 上请将延迟模式设为关闭
+DLSS frame generation requires Reflex	DLSS 帧生成需要 Reflex
+Reflex requires an NVIDIA GPU. Set latency mode to Off	Reflex 需要 NVIDIA 显卡。请将延迟模式设为关闭
+Select an HDR-capable display or turn off HDR	请选择支持 HDR 的显示器或关闭 HDR
+Select game folder	选择游戏文件夹
+Could not open folder picker	无法打开文件夹选择器
+Select shader cache folder	选择着色器缓存文件夹
+Select a folder with saves	选择包含存档的文件夹
+Supported Mods	支持的模组
+All Files	所有文件
+Select mod files or .zip archives	选择模组文件或 .zip 压缩包
+Could not open mod file picker	无法打开模组文件选择器
+VISE Runner Bundle (.zip)	VISE Runner Bundle（.zip）
+Select VISE Runner Bundle .zip	选择 VISE Runner Bundle .zip
+Could not open VISE archive picker	无法打开 VISE 压缩包选择器
+MFG Unlocker (*.dll;*.zip)	MFG Unlocker（*.dll;*.zip）
+DLL files (*.dll)	DLL 文件（*.dll）
+ZIP archives (*.zip)	ZIP 压缩包（*.zip）
+Select MFG Unlocker DLL or ZIP	选择 MFG Unlocker DLL 或 ZIP
+Could not open the MFG Unlocker file picker	无法打开 MFG Unlocker 文件选择器
+LMB Presets (.toml)	LMB 预设（.toml）
+Import preset (.toml)	导入预设（.toml）
+Could not open preset picker	无法打开预设选择器
+Could not open the report folder	无法打开报告文件夹
+Could not open the file or folder	无法打开文件或文件夹
+Could not open Windows Developer Mode settings	无法打开 Windows 开发人员模式设置
+Could not open the Windows performance options	无法打开 Windows 性能选项
+Could not open Windows Power settings	无法打开 Windows 电源设置
+Could not open your browser	无法打开浏览器
+Could not draw window · {}	无法绘制窗口 · {}
+Graphics device reset · Reconnecting	图形设备重置 · 正在重新连接
+Display problem · Retrying with a fallback	显示问题 · 正在使用回退方案重试
+Downloading update · {} / {} ({})	正在下载更新 · {} / {}（{}）
+Downloading update · {}	正在下载更新 · {}
+Downloading update…	正在下载更新…
+Verifying SHA-256 checksum…	正在校验 SHA-256 校验和…
+Extracting update safely…	正在安全解压更新…
+Applying update & preserving user files…	正在应用更新并保留用户文件…
+Restarting updated launcher…	正在重启更新后的启动器…
+Close GTA VI before applying the update	应用更新前请关闭 GTA VI
+Release {} has no downloadable Windows archive	发行版 {} 没有可下载的 Windows 压缩包
+Fetching SHA256SUMS.txt…	正在获取 SHA256SUMS.txt…
+Failed to download SHA256SUMS.txt for update verification	下载 SHA256SUMS.txt 以校验更新失败
+SHA256SUMS.txt is not valid UTF-8	SHA256SUMS.txt 不是有效的 UTF-8
+Corrupt SHA256SUMS.txt	SHA256SUMS.txt 已损坏
+Split release archive missing base filename	分卷发行压缩包缺少基础文件名
+Conflicting SHA-256 digests between SHA256SUMS.txt and release API for {}	SHA256SUMS.txt 与发行 API 中 {} 的 SHA-256 摘要冲突
+Conflicting SHA-256 digests for split part {}	分卷 {} 的 SHA-256 摘要冲突
+Update verification aborted: SHA256SUMS.txt is missing digests for split release {}	更新校验中止：SHA256SUMS.txt 缺少分卷发行版 {} 的摘要
+Downloading part {}/{} ({})	正在下载分卷 {}/{}（{}）
+Failed to download split part {}	下载分卷 {} 失败
+Verifying {}…	正在校验 {}…
+Update SHA-256 verification failed for {}: expected {}, got {}	{} 的更新 SHA-256 校验失败：期望 {}，实际 {}
+Reassembled update SHA-256 mismatch for {}: expected {}, got {}	重组后的更新 {} SHA-256 不匹配：期望 {}，实际 {}
+Release missing archive download URL	发行版缺少压缩包下载地址
+Update verification aborted: SHA256SUMS.txt is missing a SHA-256 digest for {}	更新校验中止：SHA256SUMS.txt 缺少 {} 的 SHA-256 摘要
+Downloading {}…	正在下载 {}…
+Update SHA-256 mismatch for {}: expected {}, got {}	{} 的更新 SHA-256 不匹配：期望 {}，实际 {}
+Unsafe path in update archive	更新压缩包中存在不安全路径
+Unsafe absolute or drive-prefixed path in update archive: {}	更新压缩包中存在不安全的绝对路径或盘符前缀路径：{}
+Zip-Slip path traversal rejected in update archive: {}	更新压缩包中已拒绝 Zip-Slip 路径穿越：{}
+Update SHA-256 mismatch: expected {}, got {}	更新 SHA-256 不匹配：期望 {}，实际 {}
+Validating update archive…	正在验证更新压缩包…
+Invalid or corrupt update ZIP	更新 ZIP 无效或已损坏
+Symlinks are not permitted in update archives	更新压缩包中不允许符号链接
+An update is pending. Restart the launcher.	有更新待应用。请重启启动器。
+No installable files	没有可安装的文件
+Update failed and rolled back cleanly; original installation preserved	更新失败并已完整回滚；原始安装已保留
+Update failed and rollback was INCOMPLETE ({}); original backups preserved in {}	更新失败且回滚不完整（{}）；原始备份保留在 {}
+Update stopped. Original installation preserved	更新已停止。原始安装已保留
+Interrupted update	更新中断
+No previous update backup available to roll back	没有可用于回滚的上次更新备份
+Could not wait for launcher exit	无法等待启动器退出
+Unknown time	未知时间
+Earlier snapshot	较早的快照
+Settings snapshot	设置快照
+Updated {}	已更新 {}
+Settings changed since save	保存后设置已更改
+Restored snapshot {}	已恢复快照 {}
+lmb.toml must be valid UTF-8	lmb.toml 必须是有效的 UTF-8
+Duplicate key (last value used)	重复键（使用最后一个值）
+tree_tessellation_enabled is on; disable it for much better foliage FPS and stability.	tree_tessellation_enabled 已开启；建议禁用以获得更好的植被帧率和稳定性。
+movies = off breaks in-game TVs; switch to movies = intro.	movies = off 会破坏游戏内电视；请改用 movies = intro。
+Migrated movies = off from options.ini; note this breaks in-game TVs (recommend movies = intro).	已将 options.ini 中的 movies = off 迁移；注意这会破坏游戏内电视（建议使用 movies = intro）。
+Migrated v0.6 settings to lmb.toml	已将 v0.6 设置迁移到 lmb.toml
+Legacy settings.ini resolution {}x{} exceeds primary monitor ({}x{}); reset display.resolution to match_monitor.	旧版 settings.ini 分辨率 {}x{} 超过主显示器（{}x{}）；请将 display.resolution 重置为 match_monitor。
+Detected carried-over tree_tessellation_enabled = true from v0.6 settings.ini; disabling it is strongly recommended for v0.7.0.	检测到从 v0.6 settings.ini 沿用 tree_tessellation_enabled = true；强烈建议在 v0.7.0 中禁用它。
+Found {} .dxil shader override(s) without a {} MANIFEST.json (likely left over from an older release).	发现 {} 个 .dxil 着色器覆盖文件缺少 {} 的 MANIFEST.json（可能残留自旧版本）。
+bin/shader-replace/MANIFEST.json is invalid JSON.	bin/shader-replace/MANIFEST.json 不是有效的 JSON。
+bin/shader-replace/MANIFEST.json targets '{}' instead of '{}'.	bin/shader-replace/MANIFEST.json 指向“{}”而非“{}”。
+Found {} unlisted .dxil file(s) in bin/shader-replace (e.g. {}).	在 bin/shader-replace 中发现 {} 个未列出的 .dxil 文件（例如 {}）。
+bin/shader-replace/MANIFEST.json is missing a 'files' object.	bin/shader-replace/MANIFEST.json 缺少 'files' 对象。
+The shader cache is busy in another launcher. Close it and press Play again	着色器缓存正被另一个启动器占用。请关闭它并再次点击“开始游戏”
+Another launch or save is in progress	另一个启动或保存操作正在进行
+Profiles require v0.7 or newer. Using the installed v0.6 INI settings.	配置文件需要 v0.7 或更高版本。正在使用已安装的 v0.6 INI 设置。
+Refresh unavailable. Pick a fixed cap.	刷新率不可用。请选择固定上限。
+Invalid display rate	无效的显示刷新率
+Missing settings directory	缺少设置目录
+Game settings are in use	游戏设置正在使用中
+Settings changed before launch	启动前设置已更改
+Cannot read options.ini	无法读取 options.ini
+Cannot read env.ini	无法读取 env.ini
+Cannot read settings.ini	无法读取 settings.ini
+Failed to launch the game process	启动游戏进程失败
+Select your game folder first, then import saves	请先选择游戏文件夹，然后导入存档
+Invalid title ID	无效的标题 ID
+Save source must be a directory or .zip archive	存档来源必须是文件夹或 .zip 压缩包
+Saves in this folder link outside it. Select the real saves folder	此文件夹中的存档链接到了外部。请选择真实的存档文件夹
+Refusing unsafe zip entry path	拒绝不安全的 zip 条目路径
+Save destination is unavailable	存档目标位置不可用
+Source and destination save folders are the same directory	源存档文件夹与目标存档文件夹是同一目录
+This folder contains the launcher's own saves. Select the folder that holds the saves to import	此文件夹包含启动器自己的存档。请选择要导入的存档所在文件夹
+These saves are already in the launcher's save folder	这些存档已在启动器的存档文件夹中
+This folder has saves for more than one game. Select one data\<TitleId> folder	此文件夹包含多个游戏的存档。请选择一个 data\<TitleId> 文件夹
+No saves found under data in this folder	此文件夹的 data 下未找到存档
+No local saves found	未找到本地存档
+No complete local save found	未找到完整的本地存档
+Backup must reside under data/{}/save-backups	备份必须位于 data/{}/save-backups 下
+Sibling install ({})	同级安装（{}）
+Save blocked by privacy check. Turn off Include latest save and try again.	存档被隐私检查阻止。请关闭“包含最新存档”后重试。
+Choose a .toml preset	请选择 .toml 预设
+Cannot read preset file	无法读取预设文件
+Preset file must be UTF-8 text	预设文件必须是 UTF-8 文本
+Imported preset	已导入预设
+Invalid preset TOML	预设 TOML 无效
+Invalid value for [{}] {}	[{}] {} 的值无效
+Preset contains no portable settings	预设不包含可移植设置
+No recognized preset settings found in file	文件中未找到可识别的预设设置
+{} on line {}	{}（第 {} 行）
+Graphics device removed. Check GPU driver and NVIDIA shader heap size.	图形设备已移除。请检查 GPU 驱动和 NVIDIA 着色器堆大小。
+Graphics device hung. Try a clean session without frame generation or mods.	图形设备挂起。请尝试关闭帧生成和模组的纯净会话。
+Access violation. Try the last working settings.	访问冲突。请尝试上次可用的设置。
+Generic exit 1. Verify signed files and check Windows Security for matching events.	一般性退出 1。请验证签名文件并检查 Windows 安全中心是否有匹配事件。
+Clean exit	正常退出
+Unclassified exit	未分类退出
+No recorded exit code.	没有记录的退出代码。
+Launch problem {}	启动问题 {}
+Close Steam and continue	关闭 Steam 并继续
+Steam still running	Steam 仍在运行
+Steam reopened	Steam 已重新打开
+Steam changed during recovery	恢复期间 Steam 已更改
+This launcher requires a v0.8.x (or compatible v0.7.x or v0.6.x) runtime install.	此启动器需要 v0.8.x（或兼容的 v0.7.x / v0.6.x）运行时安装。
+Unknown profile: {}	未知配置：{}
+Settings updated	设置已更新
+Choose a 64-bit winmm.dll or MFGUnlocker.dll, or a ZIP containing one	请选择 64 位 winmm.dll 或 MFGUnlocker.dll，或包含它们的 ZIP
+Could not download the MFG Unlocker. You can also locate a DLL or ZIP	无法下载 MFG Unlocker。你也可以定位一个 DLL 或 ZIP
+Download exceeds the 64 MiB limit	下载内容超过 64 MiB 限制
+The MFG Unlocker ZIP must contain {}	MFG Unlocker ZIP 必须包含 {}
+{} failed SHA-256 verification	{} 未通过 SHA-256 校验
+Could not open the selected file	无法打开所选文件
+Choose a regular DLL or ZIP file	请选择常规 DLL 或 ZIP 文件
+The unlocker DLL must be between 1 byte and 64 MiB	解锁器 DLL 大小必须在 1 字节到 64 MiB 之间
+The unlocker DLL size differs from its declared size	解锁器 DLL 大小与其声明大小不符
+Invalid ZIP directory	无效的 ZIP 目录
+Ambiguous ZIP archive: it contains duplicate entry paths	ZIP 压缩包存在歧义：包含重复条目路径
+Could not open the ZIP archive	无法打开 ZIP 压缩包
+Unsafe ZIP entry path {}	不安全的 ZIP 条目路径 {}
+ZIP entry {} exceeds the 64 MiB uncompressed limit	ZIP 条目 {} 超过 64 MiB 解压上限
+ZIP entry {} is a symbolic link	ZIP 条目 {} 是符号链接
+Ambiguous ZIP archive: it contains more than one {}	ZIP 压缩包存在歧义：包含多个 {}
+Could not access bin\mfg	无法访问 bin\mfg
+Could not access {}	无法访问 {}
+{} must be a regular DLL file	{} 必须是常规 DLL 文件
+Could not create bin\mfg	无法创建 bin\mfg
+Could not update RTX40MFG-UI.ini	无法更新 RTX40MFG-UI.ini
+Could not remove the previous {}	无法移除之前的 {}
+Could not install {} ({}); restore the previous DLL from {} ({})	无法安装 {}（{}）；请从 {} 恢复之前的 DLL（{}）
+Could not install {}	无法安装 {}
+Unsupported INI encoding	不支持的 INI 编码
+Could not remove {}	无法移除 {}
+Cannot read bin/version.json	无法读取 bin/version.json
+Missing {}	缺少 {}
+Cannot verify bin/{}	无法验证 bin/{}
+Build changed during verification	验证期间版本已更改
+unsupported CPU	不支持的 CPU
+changed {}	已更改 {}
+Could not confirm which NVIDIA profile options this engine build supports, so the driver profile was left unchanged. Try again; if it keeps failing, verify or reinstall the engine files.	无法确认此引擎版本支持哪些 NVIDIA 配置文件选项，因此驱动配置保持不变。请重试；如果仍然失败，请验证或重新安装引擎文件。
+Unsupported engine binary for NVIDIA shader heap: {}	此引擎二进制不支持 NVIDIA 着色器堆：{}
+Missing NVIDIA adapter identifier	缺少 NVIDIA 适配器标识符
+Unsupported NVIDIA shader heap target: {} (expected 1024 or 2048 MiB)	不支持的 NVIDIA 着色器堆目标：{}（应为 1024 或 2048 MiB）
+Unsupported NVIDIA shader heap target: {} MiB (expected 1024 or 2048)	不支持的 NVIDIA 着色器堆目标：{} MiB（应为 1024 或 2048）
+Cannot decline NVIDIA shader heap offer in state {}	无法在当前状态 {} 下拒绝 NVIDIA 着色器堆提议
+NVIDIA shader heap update is not currently available (state: {})	NVIDIA 着色器堆更新当前不可用（状态：{}）
+NVIDIA shader heap is already {} MiB (above {} MiB target); refusing to downgrade	NVIDIA 着色器堆已为 {} MiB（高于目标 {} MiB）；拒绝降级
+NVIDIA shader heap is already at least {} MiB	NVIDIA 着色器堆已至少为 {} MiB
+NVIDIA shader heap state changed on disk; please retry	NVIDIA 着色器堆状态已在磁盘上更改；请重试
+NVIDIA profile unavailable for this build	此版本无法使用 NVIDIA 配置文件
+Missing NVIDIA tool	缺少 NVIDIA 工具
+Missing executable	缺少可执行文件
+NVIDIA profile check failed ({})	NVIDIA 配置文件检查失败（{}）
+Pagefile set to {}-{} GB on {}: — reboot Windows once to apply	页面文件已设为 {}-{} GB（位于 {}:）— 重启 Windows 一次以生效
+Pagefile not changed: {}: has {} GB free and the fix needs {} GB. Free up space, or set the pagefile yourself with Manual.	页面文件未更改：{}: 有 {} GB 可用空间，而修复需要 {} GB。请释放空间，或使用“手动”自行设置页面文件。
+Could not read the system drive and memory size	无法读取系统盘和内存大小
+Failed to start the elevated pagefile setup	无法启动提权的页面文件设置
+Failed to set the Windows pagefile: {}	设置 Windows 页面文件失败：{}
+Windows did not keep the new pagefile setting	Windows 未保留新的页面文件设置
+Access denied (Win32 error 5)	访问被拒绝（Win32 错误 5）
+Not enough free space on the system drive (Win32 error 112)	系统盘可用空间不足（Win32 错误 112）
+Win32 error {} (0x{})	Win32 错误 {}（0x{}）
+Failed to start elevated Large Pages setup	无法启动提权的大页设置
+Failed to grant SeLockMemoryPrivilege: {}	授予 SeLockMemoryPrivilege 失败：{}
+missing	缺失
+{} bytes	{} 字节
+{}| fps · Enter	{}| 帧/秒 · 回车

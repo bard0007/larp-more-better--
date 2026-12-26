@@ -1,0 +1,17 @@
+gpu=NVIDIA GeForce RTX 2070 with Max-Q Design
+vendor=nvidia
+arch=turing
+vram_mib=8006
+driver=621.47
+ram_mib=16210
+pagefile_mib=24914
+hags=on
+dev_mode=on
+recommended_profile=series-s
+vbs=off
+hvci=off
+power_saver=off
+smbios_ram_type=0x1A configured_mhz=2933
+monitor[1]=\\.\DISPLAY1 3840x2160@60Hz primary=true hdr=false
+check[driver.nvidia] Ok: NVIDIA driver 621.47
+check[system.pagefile] Ok: Commit limit 24.3 GB

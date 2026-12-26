@@ -1,0 +1,43 @@
+﻿源码与构建说明（LarpMoreBetter 0.8.1 简体中文补丁）
+====================================================
+
+本文件夹包含用于生成中文补丁版 larp-launcher.exe 的全部修改文件，便于审查与 GPL v3 合规。
+
+来源
+----
+上游项目：larp-more-better/larp-more-better，版本 0.8.1（launcher 目录，Rust 工作区）。
+
+修改/新增文件（相对 launcher/ 目录）
+------------------------------------
+新增：
+  apps/larp-launcher/src/i18n.rs        翻译运行时：加载 i18n_zh.tsv、精确/模板匹配、递归翻译捕获参数、语言配置/环境变量、QA 日志、单元测试
+  apps/larp-launcher/src/i18n_zh.tsv    简体中文词条表（1497 条，其中 266 条为 {} 动态模板）
+  assets/fonts/NotoSansSC-Medium.ttf    Noto Sans SC 子集（静态 Medium wght=500，内部命名为 "LMB Noto Sans SC"）
+  assets/fonts/NotoSansSC-LICENSE.txt   SIL Open Font License 1.1 许可文本
+
+修改：
+  apps/larp-launcher/src/main.rs        注册 i18n 模块
+  apps/larp-launcher/src/gui.rs         启动时安装翻译钩子、读取 lmb.toml 语言设置
+  apps/larp-launcher/src/gui/paint.rs   fit() 先翻译完整字符串再按中文宽度截断
+  apps/larp-launcher/src/achievements.rs 成就导入摘要改为单一 {} 占位符，避免英文复数后缀影响中文模板
+  apps/larp-launcher/build.rs           GNU/MinGW 工具链下通过 windres 嵌入清单/图标/版本信息
+  crates/larp-ui/src/text.rs            翻译钩子接口、CJK 回退字体加载与字形回退、宽高测量
+  crates/larp-ui/src/views.rs           Painter 在 measure/text/wrap_lines 中调用翻译钩子，新增 measure_raw
+
+构建环境与命令（原样记录，实际构建在临时目录完成）
+--------------------------------------------------
+工具链：rustc 1.98.1（x86_64-pc-windows-gnu 目标）+ Cygwin MinGW-w64 GCC 9.2.0 + windres。
+环境变量：
+  CARGO_TARGET_X86_64_PC_WINDOWS_GNU_LINKER=x86_64-w64-mingw32-gcc
+  PATH 需包含 Cygwin bin 与 cargo bin。
+在 launcher 目录执行：
+  cargo +1.98.1-x86_64-pc-windows-gnu build --locked --release -p larp-launcher
+
+说明
+----
+- 生成的 larp-launcher.exe 为 16,748,032 字节；版本资源 0.8.1.0，含 32x32 图标与 PerMonitorV2 DPI 清单；仅依赖 Windows 系统 DLL。
+- 翻译表为 UTF-8 文本；{} 模板要求键与值中 {} 数量一致，且字面文本总长度至少为 2 个字符。
+- 游戏内 F10 菜单的简繁中文由上游 locales/zh-CN.json、zh-TW.json 提供，本补丁未修改引擎或语言文件。
+- lmb-zh-CN-source.patch 是相对上游 0.8.1 压缩包的统一 diff（字体二进制与许可证未包含在 diff 中，完整文件已在本目录给出）。
+- 字体子集由系统安装的 Noto Sans SC 可变字体（NotoSansSC-VF.ttf，SIL OFL 1.1）通过 fontTools 裁剪生成；已按 OFL 保留版权与许可文本，并重命名内部字体家族名以避免与 Reserved Font Name 冲突。
+- 完整许可证：source\LICENSE-GPLv3.txt（启动器整体，GPL v3.0 或更高版本）；source\launcher\assets\fonts\NotoSansSC-LICENSE.txt（字体，SIL OFL 1.1）。
